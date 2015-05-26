@@ -1,4 +1,4 @@
-Right now, most libraries are distributed as one or more of the following: AMD, CommonJS, UMD, browser globals. Because of that, developers use tools that work with those formats - such as [Browserify](https://github.com/substack/node-browserify) and [RequireJS](http://requirejs.org/) - which creates further incentive for library authors to use those legacy formats.
+Right now, most libraries are distributed as one or more of the following: AMD, CommonJS, UMD, browser globals. Because of that, developers use tools that work with those legacy formats - such as [Browserify](https://github.com/substack/node-browserify) and [RequireJS](http://requirejs.org/) - which creates further incentive for library authors to use them.
 
 What we want is for everyone to use ES6 modules! ([Here are a few reasons why they're better.](ES6-modules))
 
