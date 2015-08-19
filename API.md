@@ -123,7 +123,7 @@ rollup.rollup({
   load: function ( id, options ) {
     // * `id` is a resolved module ID
     // * `options` is an object with a `transform`
-    //   option (see above)
+    //   property (see above)
     if ( !cache.has( id ) ) {
       cache.set( id, fs.readFileSync( id, 'utf-8' ) );
     }
