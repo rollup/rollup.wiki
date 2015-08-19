@@ -63,9 +63,9 @@ rollup.rollup({
 rollup.rollup({
   entry: 'app.js',
   transform: function ( source, id ) {
-    // `source` is the module's source code
-    // `id` is the module's resolved ID
-    // (which is usually the filename)
+    // * `source` is the module's source code
+    // * `id` is the module's resolved ID
+    //   (which is usually the filename)
     return source.replace( /__ENV__/g, 'production' );
   }
 }).then(...)
@@ -80,19 +80,36 @@ rollup.rollup({
 ```js
 // app.js
 import { myLib } from 'my-lib';
-
-setInterval(...);
+/* app goes here */
 
 // build.js
 rollup.rollup({
   entry: 'app.js',
   resolveExternal: function ( id, importer ) {
-    // `id` is e.g. 'my-lib'
-    // `importer` is e.g. '/path/to/app.js'
+    // * `id` is e.g. 'my-lib'
+    // * `importer` is e.g. '/path/to/app.js'
     return '/path/to/my-packages/' + id + '.js';
   }
 }).then(...)
 ```
 
 The default `externalResolver` function looks in parent `node_modules` folders for packages that support [[jsnext:main]].
+
+### resolveId
+
+`Function` A custom function for resolving module IDs.
+
+```js
+rollup.rollup({
+  entry: 'app.js',
+  resolveId: function ( importee, importer, options ) {
+    // * `importee` is the module to resolve, e.g. the
+    //   '../foo' in `import foo from '../foo'`
+    // * `importer` is a resolved module ID
+    // * `options` is an object with `external` and
+    //   `resolveExternal` properties (see above)
+    return customResolutionAlgorithm( importer, importee );
+  }
+}).then(...)
+```
 
