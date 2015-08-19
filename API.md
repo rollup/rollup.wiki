@@ -131,3 +131,108 @@ rollup.rollup({
   }
 }).then(...)
 ```
+
+
+## bundle.generate( options )
+
+Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported:
+
+### format
+
+`String` The format of the generated bundle. One of the following:
+
+* `amd` – Asychronous Module Definition, used with module loaders like RequireJS
+* `cjs` – CommonJS, suitable for Node and Browserify/Webpack
+* `es6` – Keep the bundle as an ES6 file
+* `iife` – A self-executing function, suitable for inclusion as a `<script>` tag
+* `umd` – Universal Module Definition, works as `amd`, `cjs` and `iife` all in one
+
+### exports
+
+`String` What export mode to use. Defaults to `auto`, which guesses your intentions based on what the `entry` module exports:
+
+* `default` – suitable if you're only exporting one thing using `export default ...`
+* `named` – suitable if you're exporting more than one thing
+* `none` – suitable if you're not exporting anything (e.g. you're building an app, not a library)
+
+The difference between `default` and `named` affects how other people can consume your bundle. If you use `default`, a CommonJS user could do this, for example:
+
+```js
+var yourLib = require( 'your-lib' );
+```
+
+With `named`, a user would do this instead:
+
+```js
+var yourMethod = require( 'your-lib' ).yourMethod;
+```
+
+The wrinkle is that if you use `named` exports but *also* have a `default` export, a user would have to do something like this to use the default export:
+
+```js
+var yourLib = require( 'your-lib' );
+var yourDefaultMethod = yourLib['default'];
+```
+
+### moduleId
+
+`String` An ID to use for AMD/UMD bundles:
+
+```js
+var code = bundle.generate({
+  format: 'amd',
+  moduleId: 'my-bundle'
+}).code;
+
+// -> define(['my-bundle'],...
+```
+
+### moduleName
+
+`String` The name to use for the module for UMD/IIFE bundles (**required** for bundles with exports):
+
+```js
+var code = bundle.generate({
+  format: 'iife',
+  moduleName: 'MyBundle'
+}).code;
+
+// -> var MyBundle = (function () {...
+```
+
+### globals
+
+`Object` of `id: name` pairs (e.g. with `import Backbone from 'backbone'`, `backbone` is the `id`, `Backbone` is the global `name`, as in `window.Backbone`), used for UMD/IIFE bundles:
+
+```js
+var code = bundle.generate({
+  format: 'iife',
+  moduleName: 'MyBundle',
+  globals: {
+    backbone: 'Backbone',
+    underscore: '_'
+  }
+}).code;
+```
+
+### indent
+
+`String` the indent string to use, for formats that require code to be indented (AMD, IIFE, UMD). Can also be `false` (no indent), or `true` (the default – auto-indent)
+
+```js
+var code = bundle.generate({
+  format: 'amd',
+  indent: false
+}).code;
+```
+
+### banner
+
+### footer
+
+### sourceMap
+
+### sourceMapFile
+
+### useStrict
+
