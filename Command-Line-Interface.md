@@ -21,8 +21,23 @@ rollup [options] <entry file>
 * `-o`, `--output` – output (if absent, prints to stdout. See note 1)
 * `-f`, `--format` – the output format (see [format](https://github.com/rollup/rollup/wiki/JavaScript-API#format))
 * `-e`, `--external` – comma-separated list of module IDs to exclude (see [external](https://github.com/rollup/rollup/wiki/JavaScript-API#external))
-* `-g`, `--globals` – comma-separated list of `id:name` pairs (see [globals](https://github.com/rollup/rollup/wiki/JavaScript-API#globals))
+* `-g`, `--globals` – comma-separated list of `id:name` pairs (see [globals](https://github.com/rollup/rollup/wiki/JavaScript-API#globals), and note 2)
 * `-n`, `--name` – name of bundle in UMD/IIFE output (see [moduleName](https://github.com/rollup/rollup/wiki/JavaScript-API#modulename))
 * `-u`, `--id` – ID for AMD module (default is anonymous) (see [moduleId](https://github.com/rollup/rollup/wiki/JavaScript-API#moduleid))
 * `-m`, `--sourcemap` – generate sourcemap (`-m inline` for inline map)
 * `--no-strict` – disable 'use strict' in generated code
+
+### Notes
+
+1. When piping to stdout, only inline sourcemaps are permitted
+2. Any IDs included with the `--globals` option are automatically added as `--external` modules
+
+
+## Examples
+
+```bash
+rollup --format cjs --output bundle.js -- src/main.js
+
+rollup -f iife --globals jquery:jQuery,angular:ng \
+  -i src/app.js -o build/app.js -m build/app.js.map
+```
