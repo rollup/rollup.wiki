@@ -35,13 +35,13 @@ With CommonJS and AMD, you can *only export one thing*. Historically, we've work
 
 That's a problem, because it's more or less impossible for a module bundler or minifier to say with any certainty which bits of Underscore code you're actually using - even though you might only be using a single function.
 
-The ES6 module syntax is designed in such a way that a bundler can be much smarter about what it includes. That's where rollup comes in.
+The ES6 module syntax is designed in such a way that a bundler can be much smarter about what it includes. That's where Rollup comes in.
 
 
 ## ES6-friendly libraries
 
 Right now, most libraries are not distributed as ES6 modules. If you install a package from npm, there's a good chance it uses CommonJS, but that's about as good a guarantee as you'll get.
 
-For rollup to work its magic, it needs the library to be written in ES6 modules. The library's package.json file should use the [[jsnext:main]] field to point to the main file - see [d3-jsnext](https://github.com/rollup/d3-jsnext/blob/0fcfe6e195f14c07d6b94f67e373e23f3da1cbbc/package.json#L4) for an example.
+For Rollup to work its magic, it needs the library to be written in ES6 modules. The library's package.json file should use the [[jsnext:main]] field to point to the main file - see [d3-jsnext](https://github.com/rollup/d3-jsnext/blob/0fcfe6e195f14c07d6b94f67e373e23f3da1cbbc/package.json#L4) for an example.
 
-Until all the libraries you use are available as ES6 modules, you can use rollup to generate a CommonJS or AMD bundle, which you can then feed into something like browserify or the RequireJS optimiser. Obviously that sucks, but you can help by making your own packages ES6-compliant and lobbying the authors of your favourite libraries to do likewise!
+Until all the libraries you use are available as ES6 modules, you can use Rollup to generate a CommonJS or AMD bundle, which you can then feed into something like Browserify or the RequireJS optimiser. Obviously that sucks, but you can help by making your own packages ES6-compliant and lobbying the authors of your favourite libraries to do likewise!

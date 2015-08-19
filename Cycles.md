@@ -33,4 +33,4 @@ var contrivedExample = createObject( 42 );
 
 Try doing that with AMD. Go on, I'll wait. You *can* do it in CommonJS, assuming that you know all the relevant hoisting rules, and when to use `exports` instead of `module.exports`, and where to put it inside your module...
 
-rollup will bundle those three modules (`app.js`, `createObject.js` and `createChildren.js`) into a single AMD/CommonJS/UMD file with no problem at all.
+Rollup will bundle those three modules (`app.js`, `createObject.js` and `createChildren.js`) into a single AMD/CommonJS/UMD file with no problem at all.

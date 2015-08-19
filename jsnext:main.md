@@ -1,4 +1,4 @@
-Right now, most libraries are distributed as one or more of the following: AMD, CommonJS, UMD, browser globals. Because of that, developers use tools that work with those legacy formats - such as [Browserify](https://github.com/substack/node-browserify) and [RequireJS](http://requirejs.org/) - which creates further incentive for library authors to use them.
+Right now, most libraries are distributed as one or more of the following: AMD, CommonJS or browser globals. Because of that, developers use tools that work with those legacy formats - such as [Browserify](https://github.com/substack/node-browserify) and [RequireJS](http://requirejs.org/) - which creates further incentive for library authors to use them.
 
 What we want is for everyone to use ES6 modules! ([Here are a few reasons why they're better.](ES6-modules))
 
@@ -27,7 +27,7 @@ Assuming that `my-package` was authored as ES6 modules, and that the interface i
 }
 ```
 
-Now we're cooking with gas - `my-package` continues to work for everyone using legacy module formats, but people using ES6 module bundlers such as rollup don't have to compromise. Everyone wins!
+Now we're cooking with gas - `my-package` continues to work for everyone using legacy module formats, but people using ES6 module bundlers such as Rollup don't have to compromise. Everyone wins!
 
 
 ## We need your help!
