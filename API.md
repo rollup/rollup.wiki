@@ -113,3 +113,21 @@ rollup.rollup({
 }).then(...)
 ```
 
+### load
+
+`Function` A custom function for turning a module ID into source code.
+
+```js
+rollup.rollup({
+  entry: 'app.js',
+  load: function ( id, options ) {
+    // * `id` is a resolved module ID
+    // * `options` is an object with a `transform`
+    //   option (see above)
+    if ( !cache.has( id ) ) {
+      cache.set( id, fs.readFileSync( id, 'utf-8' ) );
+    }
+    return cache.get( id );
+  }
+}).then(...)
+```
