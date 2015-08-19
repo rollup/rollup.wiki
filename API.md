@@ -54,3 +54,45 @@ rollup.rollup({
   external: [ 'moment' ]
 }).then(...)
 ```
+
+### transform
+
+`Function` or `Array` of functions to transform source code before bundling happens:
+
+```js
+rollup.rollup({
+  entry: 'app.js',
+  transform: function ( source, id ) {
+    // `source` is the module's source code
+    // `id` is the module's resolved ID
+    // (which is usually the filename)
+    return source.replace( /__ENV__/g, 'production' );
+  }
+}).then(...)
+```
+
+*Note: transformers do not play well with sourcemaps! *
+
+### resolveExternal
+
+`Function` A custom function for resolving an external module ID:
+
+```js
+// app.js
+import { myLib } from 'my-lib';
+
+setInterval(...);
+
+// build.js
+rollup.rollup({
+  entry: 'app.js',
+  resolveExternal: function ( id, importer ) {
+    // `id` is e.g. 'my-lib'
+    // `importer` is e.g. '/path/to/app.js'
+    return '/path/to/my-packages/' + id + '.js';
+  }
+}).then(...)
+```
+
+The default `externalResolver` function looks in parent `node_modules` folders for packages that support [[jsnext:main]].
+
