@@ -14,6 +14,7 @@ Run `rollup -h` or `rollup --help` to view usage instructions.
 
 ```bash
 rollup [options] <entry file>
+```
 
 * `-v`, `--version` – show version number
 * `-i`, `--input` – input (alternative to <entry file>)
