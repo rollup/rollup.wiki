@@ -273,3 +273,11 @@ fs.writeFileSync( 'bundle.js', result.code );
 
 ### useStrict
 
+`true` or `false` (defaults to `true`) – whether to include the 'use strict' pragma at the top of generated non-ES6 bundles. Strictly-speaking (geddit?), ES6 modules are *always* in strict mode, so you shouldn't disable this without good reason.
+
+```js
+var result = bundle.generate({
+  format: 'cjs',
+  useStrict: false
+});
+```
