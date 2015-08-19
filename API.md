@@ -226,13 +226,50 @@ var code = bundle.generate({
 }).code;
 ```
 
-### banner
+### banner/footer
 
-### footer
+`String` A string to prepend/append to the bundle. (Note: `banner` and `footer` options will not break sourcemaps)
+
+```js
+var code = bundle.generate({
+  format: 'cjs',
+  banner: '/* my-library version ' + version + ' */',
+  footer: '/* follow me on Twitter! @rich_harris */'
+}).code;
+```
 
 ### sourceMap
 
+`true` or `'inline'`. Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
+
+* `map.toString()` – shorthand for `JSON.stringify( map )`
+* `map.toUrl()` – generates a data URI, suitable for appending to a file
+
 ### sourceMapFile
+
+`String` The location of the generated code, relative to the sourcemap (e.g. `bundle.js` relative to `bundle.js.map`)
+
+```js
+// sourcemap as separate file (recommended)
+var result = bundle.generate({
+  format: 'cjs',
+  sourceMap: true,
+  sourceMapFile: 'bundle.js'
+});
+
+fs.writeFileSync( 'bundle.js', result.code +
+  '\n//# sourceMappingURL=bundle.js.map' );
+fs.writeFileSync( 'bundle.js.map', result.map.toString() );
+
+// inline sourcemap
+var result = = bundle.generate({
+  format: 'cjs',
+  sourceMap: 'inline',
+  sourceMapFile: 'bundle.js'
+});
+
+fs.writeFileSync( 'bundle.js', result.code );
+```
 
 ### useStrict
 
