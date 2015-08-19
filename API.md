@@ -135,7 +135,7 @@ rollup.rollup({
 
 ## bundle.generate( options )
 
-Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported:
+Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
 
 ### format
 
@@ -143,7 +143,7 @@ Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sour
 
 * `amd` – Asychronous Module Definition, used with module loaders like RequireJS
 * `cjs` – CommonJS, suitable for Node and Browserify/Webpack
-* `es6` – Keep the bundle as an ES6 file
+* `es6` (default) – Keep the bundle as an ES6 file
 * `iife` – A self-executing function, suitable for inclusion as a `<script>` tag
 * `umd` – Universal Module Definition, works as `amd`, `cjs` and `iife` all in one
 
