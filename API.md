@@ -71,7 +71,7 @@ rollup.rollup({
 }).then(...)
 ```
 
-*Note: transformers do not play well with sourcemaps! *
+*Note: transformers do not play well with sourcemaps!*
 
 ### resolveExternal
 
