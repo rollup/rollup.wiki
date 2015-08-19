@@ -15,8 +15,7 @@ rollup.rollup({
     format: 'cjs'
   });
 
-  fs.writeFileSync( 'bundle.js', result.code + '\n//# sourceMappingURL=bundle.js.map' );
-  fs.writeFileSync( 'bundle.js.map', result.map.toString() );
+  fs.writeFileSync( 'bundle.js', result.code );
 
   // Alternatively, let Rollup do it for you
   // (this returns a promise)
