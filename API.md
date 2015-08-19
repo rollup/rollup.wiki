@@ -170,8 +170,8 @@ var yourMethod = require( 'your-lib' ).yourMethod;
 The wrinkle is that if you use `named` exports but *also* have a `default` export, a user would have to do something like this to use the default export:
 
 ```js
-var yourLib = require( 'your-lib' );
-var yourDefaultMethod = yourLib['default'];
+var yourMethod = require( 'your-lib' ).yourMethod;
+var yourLib = require( 'your-lib' )['default'];
 ```
 
 ### moduleId
