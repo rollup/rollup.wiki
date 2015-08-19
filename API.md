@@ -30,3 +30,27 @@ rollup.rollup({
 ## rollup.rollup( options )
 
 Returns a Promise that resolves with a `bundle`. The following `options` are supported:
+
+### entry
+
+`String` Required. The bundle's entry point (e.g. your `main.js` or `app.js` or `index.js`)
+
+### external
+
+`Array` of strings. A list of external module IDs. This allows you to, for example, depend on CommonJS dependencies installed via npm:
+
+```js
+// app.js
+import moment from 'moment';
+
+setInterval( function () {
+  var timeStr = moment().format( 'h:mm:ss a' );
+  console.log( 'the time is ' + timeStr );
+}, 1000 );
+
+// build.js
+rollup.rollup({
+  entry: 'app.js',
+  external: [ 'moment' ]
+}).then(...)
+```
