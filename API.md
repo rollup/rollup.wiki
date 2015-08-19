@@ -29,11 +29,11 @@ rollup.rollup({
 
 ## rollup.rollup( options )
 
-Returns a Promise that resolves with a `bundle`. The following `options` are supported:
+Returns a Promise that resolves with a `bundle`. The following `options` are supported (only `entry` is required):
 
 ### entry
 
-`String` Required. The bundle's entry point (e.g. your `main.js` or `app.js` or `index.js`)
+`String` **required** The bundle's entry point (e.g. your `main.js` or `app.js` or `index.js`)
 
 ### external
 
