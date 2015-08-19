@@ -36,8 +36,14 @@ rollup [options] <entry file>
 ## Examples
 
 ```bash
-rollup --format cjs --output bundle.js -- src/main.js
+# create a self-executing bundle...
+rollup --format iife -- src/app.js > build/app.js
 
+# ...with inline sourcemaps:
+rollup -f iife --sourcemap inline -- src/app.js > build/app.js
+
+# create a bundle with dependencies on jQuery and Angular,
+# with a sourcemap in a separate file
 rollup -f iife --globals jquery:jQuery,angular:ng \
   -i src/app.js -o build/app.js -m build/app.js.map
 ```
