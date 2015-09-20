@@ -18,7 +18,8 @@ rollup.rollup({
   fs.writeFileSync( 'bundle.js', result.code );
 
   // Alternatively, let Rollup do it for you
-  // (this returns a promise)
+  // (this returns a promise). This is much
+  // easier if you're generating a sourcemap
   bundle.write({
     format: 'cjs',
     dest: 'bundle.js'
