@@ -260,15 +260,6 @@ var result = bundle.generate({
 fs.writeFileSync( 'bundle.js', result.code +
   '\n//# sourceMappingURL=bundle.js.map' );
 fs.writeFileSync( 'bundle.js.map', result.map.toString() );
-
-// inline sourcemap
-var result = = bundle.generate({
-  format: 'cjs',
-  sourceMap: 'inline',
-  sourceMapFile: 'bundle.js'
-});
-
-fs.writeFileSync( 'bundle.js', result.code );
 ```
 
 ### useStrict
@@ -281,3 +272,42 @@ var result = bundle.generate({
   useStrict: false
 });
 ```
+
+
+## bundle.write( options )
+
+Similar to `bundle.generate`, except that it writes the file (and accompanying sourcemap file, if appropriate) to the file system. Returns a Promise.
+
+The options are as per `bundle.generate`, with one additional required option, `dest`, and two slightly different options, `sourceMap` and `sourceMapFile`:
+
+
+### dest
+
+The file to write to. If `options.sourceMap === true`, two files will be created – `dest` and `dest + '.map`.
+
+
+### sourceMap
+
+If `true`, a separate sourcemap file will be created. If `inline`, the sourcemap will be appended to the resulting `dest` file as a data URI.
+
+```js
+// sourcemap as separate file (recommended) -
+// creates bundle.js and bundle.js.map
+bundle.write({
+  dest: 'bundle.js',
+  format: 'cjs',
+  sourceMap: true
+});
+
+// inline sourcemap - creates bundle.js
+bundle.write({
+  dest: 'bundle.js',
+  format: 'cjs',
+  sourceMap: 'inline'
+});
+```
+
+
+### sourceMapFile
+
+This option is unnecessary, as it defaults to the value of `dest`.
