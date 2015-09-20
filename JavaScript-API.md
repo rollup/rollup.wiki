@@ -240,7 +240,7 @@ var code = bundle.generate({
 
 ### sourceMap
 
-`true` or `'inline'`. Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
+Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
 
 * `map.toString()` – shorthand for `JSON.stringify( map )`
 * `map.toUrl()` – generates a data URI, suitable for appending to a file
@@ -250,7 +250,6 @@ var code = bundle.generate({
 `String` The location of the generated code, relative to the sourcemap (e.g. `bundle.js` relative to `bundle.js.map`)
 
 ```js
-// sourcemap as separate file (recommended)
 var result = bundle.generate({
   format: 'cjs',
   sourceMap: true,
