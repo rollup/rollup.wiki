@@ -17,7 +17,7 @@ rollup [options] <entry file>
 ```
 
 * `-v`, `--version` – show version number
-* `-i`, `--input` – input (alternative to <entry file>)
+* `-i`, `--input` – input (alternative to &lt;entry file&gt;)
 * `-o`, `--output` – output (if absent, prints to stdout. See note 1)
 * `-f`, `--format` – the output format (see [format](https://github.com/rollup/rollup/wiki/JavaScript-API#format))
 * `-e`, `--external` – comma-separated list of module IDs to exclude (see [external](https://github.com/rollup/rollup/wiki/JavaScript-API#external))
