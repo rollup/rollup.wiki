@@ -248,20 +248,21 @@ Whether to generate a sourcemap. If `true`, the return value from `bundle.genera
 
 ### sourceMapFile
 
-`String` The location of the generated code, relative to the sourcemap (e.g. `bundle.js` relative to `bundle.js.map`).
-
-Including this property will make all the file paths in your sourcemap relative rather than absolute.
+`String` The location of the generated bundle. If this is an absolute path, all the `sources` paths in the sourcemap will be relative to it. The `map.file` property is the basename of `sourceMapFile`, as the location of the sourcemap is assumed to be adjacent to the bundle.
 
 ```js
 var result = bundle.generate({
   format: 'cjs',
   sourceMap: true,
-  sourceMapFile: 'bundle.js'
+  sourceMapFile: '/path/to/my-package/dist/bundle.js'
 });
 
-fs.writeFileSync( 'bundle.js', result.code +
+result.map.file; // 'bundle.js'
+result.map.sources; // ['../src/main.js', '../src/foo.js', ...]
+
+fs.writeFileSync( 'dist/bundle.js', result.code +
   '\n//# sourceMappingURL=bundle.js.map' );
-fs.writeFileSync( 'bundle.js.map', result.map.toString() );
+fs.writeFileSync( 'dist/bundle.js.map', result.map.toString() );
 ```
 
 ### useStrict
