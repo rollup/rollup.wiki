@@ -248,7 +248,9 @@ Whether to generate a sourcemap. If `true`, the return value from `bundle.genera
 
 ### sourceMapFile
 
-`String` The location of the generated code, relative to the sourcemap (e.g. `bundle.js` relative to `bundle.js.map`)
+`String` The location of the generated code, relative to the sourcemap (e.g. `bundle.js` relative to `bundle.js.map`).
+
+Including this property will make all the file paths in your sourcemap relative rather than absolute.
 
 ```js
 var result = bundle.generate({
