@@ -26,6 +26,7 @@ rollup [options] <entry file>
 * `-u`, `--id` – ID for AMD module (default is anonymous) (see [moduleId](https://github.com/rollup/rollup/wiki/JavaScript-API#moduleid))
 * `-m`, `--sourcemap` – generate sourcemap (`-m inline` for inline map)
 * `--no-strict` – disable 'use strict' in generated code
+* `--no-indent` – disable indentation
 
 ### Notes
 
