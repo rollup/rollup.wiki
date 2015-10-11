@@ -239,6 +239,17 @@ var code = bundle.generate({
 }).code;
 ```
 
+### intro/outro
+
+`String` Similar to `banner` and `footer`, except that the code goes *inside* any format-specific wrapper
+
+```js
+var code = bundle.generate({
+  format: 'umd',
+  intro: 'var ENVIRONMENT = "production";'
+}).code;
+```
+
 ### sourceMap
 
 Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
