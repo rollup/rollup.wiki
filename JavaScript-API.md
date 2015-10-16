@@ -76,7 +76,7 @@ rollup.rollup({
 
 ### resolveExternal
 
-`Function` A custom function for resolving an external module ID:
+`Function` or `Array` of functions for resolving an external module ID:
 
 ```js
 // app.js
@@ -98,7 +98,7 @@ The default `externalResolver` function looks in parent `node_modules` folders f
 
 ### resolveId
 
-`Function` A custom function for resolving module IDs.
+`Function` or `Array` of functions for resolving module IDs.
 
 ```js
 rollup.rollup({
@@ -116,7 +116,7 @@ rollup.rollup({
 
 ### load
 
-`Function` A custom function for turning a module ID into source code.
+`Function` or `Array` of functions for turning a module ID into source code.
 
 ```js
 rollup.rollup({
