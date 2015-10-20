@@ -47,7 +47,7 @@ rollup.rollup({
 
     // `names` -> `globals`
     globals: {
-      'other-lib: 'otherLib'
+      'other-lib': 'otherLib'
     }
   });
 });
