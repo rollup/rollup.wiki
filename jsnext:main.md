@@ -16,14 +16,14 @@ Typically, a library will be accompanied with a `package.json` file (this is man
 
 That instructs Browserify or Webpack or [insert module bundler here] to include the contents of `dist/my-package.js` - plus any dependencies it has - in your bundle when you call `require('my-package')` in your app or library.
 
-Assuming that `my-package` was authored as ES6 modules, and that the interface is defined in `src/my-package.js`, we can include that information in `package.json` *alongside* the existing `main` field:
+But for ES6-aware tools like Rollup, using the CommonJS (or Universal Module Definition) build isn't ideal, because we can't then take advantage of ES6 features. So assuming that you've written your package as ES6 modules, you can generate an ES6 module build *alongside* your CommonJS/UMD build:
 
 ```js
 {
   "name": "my-package",
   "version": "0.1.0",
-  "main": "dist/my-package.js",
-  "jsnext:main": "src/my-package.js"
+  "main": "dist/my-package.umd.js",
+  "jsnext:main": "dist/my-package.es6.js"
 }
 ```
 
