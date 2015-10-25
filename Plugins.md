@@ -7,7 +7,9 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
+* [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 
 
 ## Using plugins
