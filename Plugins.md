@@ -1,5 +1,3 @@
-**This page is under construction – it relates to an unreleased feature. See https://github.com/rollup/rollup/pull/209 for more details**
-
 Plugins allow you to customise Rollup's behaviour by, for example, transpiling code before bundling, or finding third-party modules in your `node_modules` folder.
 
 
@@ -7,6 +5,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
