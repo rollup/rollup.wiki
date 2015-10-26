@@ -36,7 +36,7 @@ Your plugin package should export a function that returns an object with one or 
 
 * `load` – a custom `id => code` loader
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies)
-* `transform` – a `source => code` or `source => { code, map }` transformer function
+* `transform` – a `source => code` or `source => { code, map }` module transformer function
 * `intro` – a function for generating intro text
 * `outro` – a function for generating outro text
 
@@ -44,4 +44,24 @@ More properties may be supported in future, as and when they prove necessary.
 
 ### Conventions
 
-TK...
+Transformer plugins (i.e. those that return a `transform` function for e.g. transpiling non-JS files) should support `options.include` and `options.exclude`, both of which can be a minimatch pattern or an array of minimatch patterns. If `options.include` is omitted or of zero length, files should be included by default; otherwise they should only be included if the ID matches one of the patterns.
+
+Use [rollup-pluginutils](https://github.com/rollup/rollup-pluginutils) to implement this:
+
+```js
+import { createFilter } from 'rollup-pluginutils';
+
+export default function myPlugin ( options = {} ) {
+  var filter = createFilter( options.include, options.exclude );
+
+  return {
+    transform ( code, id ) {
+      if ( !filter( id ) ) return;
+
+      // proceed with the transformation...
+    }
+  };
+}
+```
+
+If you create a plugin that you think would be useful to others, please publish it to npm and add it to this page!
