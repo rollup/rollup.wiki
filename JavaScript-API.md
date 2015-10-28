@@ -38,7 +38,7 @@ Returns a Promise that resolves with a `bundle`. The following `options` are sup
 
 ### external
 
-`Array` of strings. A list of external module IDs. This allows you to, for example, depend on CommonJS dependencies installed via npm:
+`Array` of strings. A list of IDs of modules that should remain external to the bundle.
 
 ```js
 // app.js
