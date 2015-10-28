@@ -56,83 +56,23 @@ rollup.rollup({
 }).then(...)
 ```
 
-### transform
+### plugins
 
-`Function` or `Array` of functions to transform source code before bundling happens:
-
-```js
-rollup.rollup({
-  entry: 'app.js',
-  transform: function ( source, id ) {
-    // * `source` is the module's source code
-    // * `id` is the module's resolved ID
-    //   (which is usually the filename)
-    return source.replace( /__ENV__/g, 'production' );
-  }
-}).then(...)
-```
-
-*Note: transformers do not play well with sourcemaps!*
-
-### resolveExternal
-
-`Function` or `Array` of functions for resolving an external module ID:
+`Array` of plugin objects (or a single plugin object) – see [[Plugins]] for more information.
 
 ```js
-// app.js
-import { myLib } from 'my-lib';
-/* app goes here */
+import { rollup } from 'rollup';
+import npm from 'rollup-plugin-npm';
+import commonjs from 'rollup-plugin-commonjs';
 
-// build.js
-rollup.rollup({
-  entry: 'app.js',
-  resolveExternal: function ( id, importer ) {
-    // * `id` is e.g. 'my-lib'
-    // * `importer` is e.g. '/path/to/app.js'
-    return '/path/to/my-packages/' + id + '.js';
-  }
-}).then(...)
+rollup({
+  entry: 'main.js,
+  plugins: [
+    npm({ jsnext: true, main: true },
+    commonjs({ include: 'node_modules/**' })
+  ]
+}).then(...);
 ```
-
-The default `externalResolver` function looks in parent `node_modules` folders for packages that support [[jsnext:main]].
-
-### resolveId
-
-`Function` or `Array` of functions for resolving module IDs.
-
-```js
-rollup.rollup({
-  entry: 'app.js',
-  resolveId: function ( importee, importer, options ) {
-    // * `importee` is the module to resolve, e.g. the
-    //   '../foo' in `import foo from '../foo'`
-    // * `importer` is a resolved module ID
-    // * `options` is an object with `external` and
-    //   `resolveExternal` properties (see above)
-    return customResolutionAlgorithm( importer, importee );
-  }
-}).then(...)
-```
-
-### load
-
-`Function` or `Array` of functions for turning a module ID into source code.
-
-```js
-rollup.rollup({
-  entry: 'app.js',
-  load: function ( id, options ) {
-    // * `id` is a resolved module ID
-    // * `options` is an object with a `transform`
-    //   property (see above)
-    if ( !cache.has( id ) ) {
-      cache.set( id, fs.readFileSync( id, 'utf-8' ) );
-    }
-    return cache.get( id );
-  }
-}).then(...)
-```
-
 
 ## bundle.generate( options )
 
