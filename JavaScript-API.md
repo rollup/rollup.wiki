@@ -68,7 +68,7 @@ import commonjs from 'rollup-plugin-commonjs';
 rollup({
   entry: 'main.js',
   plugins: [
-    npm({ jsnext: true, main: true },
+    npm({ jsnext: true, main: true }),
     commonjs({ include: 'node_modules/**' })
   ]
 }).then(...);
