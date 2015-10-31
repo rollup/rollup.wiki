@@ -39,6 +39,8 @@ Your plugin package should export a function that returns an object with one or 
 * `transform` – a `source => code` or `source => { code, map }` module transformer function
 * `intro` – a function for generating intro text
 * `outro` – a function for generating outro text
+* `banner` – a string, or a function that returns a string
+* `footer` – a string, or a function that returns a string
 
 More properties may be supported in future, as and when they prove necessary.
 
