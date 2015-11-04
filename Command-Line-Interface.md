@@ -49,3 +49,15 @@ rollup -f iife --sourcemap inline -- src/app.js > build/app.js
 rollup -f iife --globals jquery:jQuery,angular:ng \
   -i src/app.js -o build/app.js -m build/app.js.map
 ```
+
+If using the `-c` or `--config` option, the config file should look something like:
+
+```javascript
+import babel from 'rollup-plugin-babel';
+
+export default {
+  entry: 'src/main.js',
+  plugins: [ babel() ],
+  format: 'umd'
+};
+```
