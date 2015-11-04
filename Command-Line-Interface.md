@@ -61,3 +61,36 @@ export default {
   format: 'umd'
 };
 ```
+
+
+## Using a config file
+
+Most options can be specified via the command line directly, but you may prefer to use a 'config file' if you're using [[plugins]], or if you want to set options programmatically.
+
+To use a config file, use the `--config` or `-c` option:
+
+```bash
+# by default, rollup.config.js in the
+# current directory is used...
+rollup -c
+
+# ...but you can specify a particular file:
+rollup -c myotherconfig.js
+```
+
+The config file itself is simply a JavaScript module:
+
+```js
+import babel from 'rollup-plugin-babel';
+
+export default {
+  entry: 'src/main.js',
+  dest: 'dist/bundle.js',
+  format: 'umd',
+  plugins: [ babel() ]
+};
+```
+
+(You can also use `require()` and `module.exports` syntax if you prefer.)
+
+Any options specified via the command line will override the equivalent options in the config file – so in the example above, `rollup -c -f cjs -o dist/bundle.cjs.js` would write a CommonJS file to `dist/bundle.cjs.js`.
