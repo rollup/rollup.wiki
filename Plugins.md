@@ -28,8 +28,6 @@ rollup.rollup({
 
 Consult each plugin's documentation for detailed documentation.
 
-Plugins are not currently supported via the CLI.
-
 
 ## Creating plugins
 
