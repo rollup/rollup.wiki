@@ -65,4 +65,6 @@ export default function myPlugin ( options = {} ) {
 }
 ```
 
+If a plugin transforms source code, it should generate a sourcemap automatically, unless there's a specific `sourceMap: false` option.
+
 If you create a plugin that you think would be useful to others, please publish it to npm and add it to this page!
