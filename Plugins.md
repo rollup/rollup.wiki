@@ -65,6 +65,13 @@ export default function myPlugin ( options = {} ) {
 }
 ```
 
-If a plugin transforms source code, it should generate a sourcemap automatically, unless there's a specific `sourceMap: false` option.
+If a plugin transforms source code, it should generate a sourcemap automatically, unless there's a specific `sourceMap: false` option. Rollup only cares about the `mappings` property (everything else is handled automatically). If it doesn't make sense to generate a sourcemap (e.g. [rollup-plugin-string](https://github.com/TrySound/rollup-plugin-string), return an empty sourcemap:
+
+```js
+return {
+  code: transformedCode,
+  map: { mappings: '' }
+};
+```
 
 If you create a plugin that you think would be useful to others, please publish it to npm and add it to this page!
