@@ -60,6 +60,10 @@ export default function myPlugin ( options = {} ) {
       if ( !filter( id ) ) return;
 
       // proceed with the transformation...
+      return {
+        code: generatedCode,
+        map: generatedSourceMap
+      };
     }
   };
 }
