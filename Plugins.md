@@ -10,6 +10,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
+* [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 
 
 ## Using plugins
