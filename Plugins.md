@@ -19,11 +19,11 @@ Rollup accepts an array of plugins:
 
 ```js
 import { rollup } from 'rollup';
-import commonjs from 'rollup-plugin-commonjs';
+import npm from 'rollup-plugin-npm';
 
 rollup.rollup({
   entry: 'main.js',
-  plugins: [ commonjs({ jsnext: true, main: true }) ]
+  plugins: [ npm({ jsnext: true, main: true }) ]
 }).then(...);
 ```
 
