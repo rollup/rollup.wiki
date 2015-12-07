@@ -35,7 +35,7 @@ Consult each plugin's documentation for detailed documentation.
 Your plugin package should export a function that returns an object with one or more of the following properties:
 
 * `load` – a custom `id => code` loader
-* `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies)
+* `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` defers to the default resolution behavior.
 * `transform` – a `source => code` or `source => { code, map }` module transformer function
 * `intro` – a function for generating intro text
 * `outro` – a function for generating outro text
