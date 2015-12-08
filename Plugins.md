@@ -11,6 +11,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
+* [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 
 
 ## Using plugins
