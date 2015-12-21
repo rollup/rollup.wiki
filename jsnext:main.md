@@ -1,8 +1,10 @@
 Right now, most libraries are distributed as one or more of the following: AMD, CommonJS or browser globals. Because of that, developers use tools that work with those legacy formats - such as [Browserify](https://github.com/substack/node-browserify) and [RequireJS](http://requirejs.org/) - which creates further incentive for library authors to use them.
 
-What we want is for everyone to use ES6 modules! ([Here are a few reasons why they're better.](ES6-modules))
+What we want is for everyone to use ES2015 modules! ([Here are a few reasons why they're better.](ES6-modules))
 
 **`jsnext:main` is how we get there.**
+
+`jsnext:main` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
 
 Typically, a library will be accompanied with a `package.json` file (this is mandatory if you're publishing on npm, for example). That file will often specify a `main` property - something like this:
 
@@ -14,20 +16,20 @@ Typically, a library will be accompanied with a `package.json` file (this is man
 }
 ```
 
-That instructs Browserify or Webpack or [insert module bundler here] to include the contents of `dist/my-package.js` - plus any dependencies it has - in your bundle when you call `require('my-package')` in your app or library.
+That instructs Browserify or Webpack or [insert module bundler here] to include the contents of `dist/my-package.js` – plus any dependencies it has – in your bundle when you call `require('my-package')` in your app or library.
 
-But for ES6-aware tools like Rollup, using the CommonJS (or Universal Module Definition) build isn't ideal, because we can't then take advantage of ES6 features. So assuming that you've written your package as ES6 modules, you can generate an ES6 module build *alongside* your CommonJS/UMD build:
+But for ES2015-aware tools like Rollup, using the CommonJS (or Universal Module Definition) build isn't ideal, because we can't then take advantage of ES2015 module features. So assuming that you've written your package as ES2015 modules, you can generate an ES2015 module build *alongside* your CommonJS/UMD build:
 
 ```js
 {
   "name": "my-package",
   "version": "0.1.0",
   "main": "dist/my-package.umd.js",
-  "jsnext:main": "dist/my-package.es6.js"
+  "jsnext:main": "dist/my-package.es2015.js"
 }
 ```
 
-Now we're cooking with gas - `my-package` continues to work for everyone using legacy module formats, but people using ES6 module bundlers such as Rollup don't have to compromise. Everyone wins!
+Now we're cooking with gas - `my-package` continues to work for everyone using legacy module formats, but people using ES2015 module bundlers such as Rollup don't have to compromise. Everyone wins!
 
 
 ## We need your help!
