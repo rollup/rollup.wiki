@@ -8,12 +8,12 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
+* [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
+* [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
-* [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
-* [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 
 
 ## Using plugins
