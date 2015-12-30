@@ -24,7 +24,7 @@ Rollup accepts an array of plugins:
 import { rollup } from 'rollup';
 import npm from 'rollup-plugin-npm';
 
-rollup.rollup({
+rollup({
   entry: 'main.js',
   plugins: [ npm({ jsnext: true, main: true }) ]
 }).then(...);
