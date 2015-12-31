@@ -62,6 +62,7 @@ export default {
 };
 ```
 
+> Note: to use rollup-plugin-babel, you need `babel` and `babel-preset-es2015-rollup` installed as dev-dependencies and babel needs to be configured to use the `es2015-rollup` preset. ([Reference](https://github.com/rollup/rollup-plugin-babel))
 
 ## Using a config file
 
