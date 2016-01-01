@@ -56,6 +56,10 @@ rollup.rollup({
 }).then(...)
 ```
 
+### onwarn
+
+`Function` that will intercept warning messages. If not supplied, warnings will be deduplicated and printed to the console.
+
 ### plugins
 
 `Array` of plugin objects (or a single plugin object) – see [[Plugins]] for more information.
