@@ -160,6 +160,8 @@ var code = bundle.generate({
 }).code;
 ```
 
+Alternatively, supply a function that will turn an external module ID into a global.
+
 ### indent
 
 `String` the indent string to use, for formats that require code to be indented (AMD, IIFE, UMD). Can also be `false` (no indent), or `true` (the default – auto-indent)
