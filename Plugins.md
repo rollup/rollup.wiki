@@ -11,6 +11,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
+* [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
