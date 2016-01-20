@@ -16,6 +16,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
+* [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 
 
 ## Using plugins
