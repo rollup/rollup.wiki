@@ -4,6 +4,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 ## List of plugins
 
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
+* [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
