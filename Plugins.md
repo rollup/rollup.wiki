@@ -7,6 +7,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
@@ -15,10 +16,10 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
+* [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
-* [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
 
