@@ -8,6 +8,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
+* [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
