@@ -14,7 +14,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
-* [npm](https://github.com/rollup/rollup-plugin-npm) – use modules from `node_modules`, installed with npm
+* [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
