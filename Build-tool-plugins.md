@@ -1,5 +1,3 @@
-## Build tool plugins
-
 * [grunt-rollup](https://www.npmjs.com/package/grunt-rollup)
 * [gobble-rollup](https://www.npmjs.com/package/gobble-rollup)
 
