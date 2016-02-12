@@ -1,9 +1,9 @@
-# Build tool plugins
+## Build tool plugins
 
 * [grunt-rollup](https://www.npmjs.com/package/grunt-rollup)
 * [gobble-rollup](https://www.npmjs.com/package/gobble-rollup)
 
-# Gulp usage
+## Gulp usage
 
 *We do not recommend to use gulp/stream wrappers around rollup, because they can introduce unexpected issues. Use Rollup API directly.*
 
