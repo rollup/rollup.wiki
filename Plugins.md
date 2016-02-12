@@ -60,6 +60,12 @@ More properties may be supported in future, as and when they prove necessary.
 
 ### Conventions
 
+- Plugins should have clear name with `rollup-plugin-` prefix.
+- Include `rollup-plugin` keyword in `package.json`.
+- Plugins should be tested. We recommend [mocha](https://github.com/mochajs/mocha) or [ava](https://github.com/sindresorhus/ava) which support promises out of the box.
+- Use asynchronous methods when it is possible.
+- Document your plugin in English.
+
 Transformer plugins (i.e. those that return a `transform` function for e.g. transpiling non-JS files) should support `options.include` and `options.exclude`, both of which can be a minimatch pattern or an array of minimatch patterns. If `options.include` is omitted or of zero length, files should be included by default; otherwise they should only be included if the ID matches one of the patterns.
 
 Use [rollup-pluginutils](https://github.com/rollup/rollup-pluginutils) to implement this:
