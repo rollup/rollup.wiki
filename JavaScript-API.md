@@ -38,7 +38,10 @@ Returns a Promise that resolves with a `bundle`. The following `options` are sup
 
 ### external
 
-`Array` of strings. A list of IDs of modules that should remain external to the bundle.
+`Array` of strings. A list of IDs of modules that should remain external to the bundle. The IDs should be either:
+
+1. the name of an external dependency
+1. a resolved ID (like an absolute path to a file)
 
 ```js
 // app.js
@@ -50,9 +53,14 @@ setInterval( function () {
 }, 1000 );
 
 // build.js
+import * as path from 'path';
+
 rollup.rollup({
   entry: 'app.js',
-  external: [ 'moment' ]
+  external: [
+    'moment',
+    path.resolve( './src/special-file.js' ) 
+  ]
 }).then(...)
 ```
 
