@@ -3,6 +3,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 
 ## List of plugins
 
+* [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
@@ -21,6 +22,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
+* [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
