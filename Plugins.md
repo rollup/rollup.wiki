@@ -24,6 +24,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
+* [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
 
