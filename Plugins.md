@@ -35,11 +35,11 @@ Rollup accepts an array of plugins:
 
 ```js
 import { rollup } from 'rollup';
-import npm from 'rollup-plugin-npm';
+import nodeResolve from 'rollup-plugin-node-resolve';
 
 rollup({
   entry: 'main.js',
-  plugins: [ npm({ jsnext: true, main: true }) ]
+  plugins: [ nodeResolve({ jsnext: true, main: true }) ]
 }).then(...);
 ```
 
@@ -64,7 +64,7 @@ More properties may be supported in future, as and when they prove necessary.
 
 ### Conventions
 
-- Plugins should have clear name with `rollup-plugin-` prefix.
+- Plugins should have a clear name with `rollup-plugin-` prefix.
 - Include `rollup-plugin` keyword in `package.json`.
 - Plugins should be tested. We recommend [mocha](https://github.com/mochajs/mocha) or [ava](https://github.com/sindresorhus/ava) which support promises out of the box.
 - Use asynchronous methods when it is possible.
