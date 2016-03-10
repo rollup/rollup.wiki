@@ -15,7 +15,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
-* [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, global, __dirname, and __filename)
+* [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
