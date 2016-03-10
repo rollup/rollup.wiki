@@ -52,7 +52,7 @@ Consult each plugin's documentation for detailed documentation.
 Your plugin package should export a function that returns an object with one or more of the following properties:
 
 * `options` – a function that replaces or manipulates the options object passed to `rollup.rollup`
-* `load` – a custom `id => code` loader
+* `load` – a custom `id => code` loader or return null or undefined to defer to another loader.
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning any other falsy value signals that `importee` should be treated as an external module and not included in the bundle.
 * `transform` – a `source => code` or `source => { code, map }` module transformer function
 * `transformBundle` – a `source => code` or `source => { code, map }` bundle transformer function
