@@ -74,13 +74,13 @@ rollup.rollup({
 
 ```js
 import { rollup } from 'rollup';
-import npm from 'rollup-plugin-npm';
+import nodeResolve from 'rollup-plugin-node-resolve';
 import commonjs from 'rollup-plugin-commonjs';
 
 rollup({
   entry: 'main.js',
   plugins: [
-    npm({ jsnext: true, main: true }),
+    nodeResolve({ jsnext: true, main: true }),
     commonjs({ include: 'node_modules/**' })
   ]
 }).then(...);
