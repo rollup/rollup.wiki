@@ -4,6 +4,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 ## List of plugins
 
 * [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
+* [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
