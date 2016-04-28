@@ -28,6 +28,12 @@ rollup [options] <entry file>
 * `-m`, `--sourcemap` – generate sourcemap (`-m inline` for inline map)
 * `--no-strict` – disable 'use strict' in generated code
 * `--no-indent` – disable indentation
+* `--environment <values>` – settings passed to config file
+* `--no-conflict` – generate a noConflict method for UMD globals
+* `--intro` – content to insert at top of bundle (inside wrapper)
+* `--outro` – content to insert at end of bundle (inside wrapper)
+* `--banner` – content to insert at top of bundle (outside wrapper)
+* `--footer` – content to insert at end of bundle (outside wrapper)
 
 ### Notes
 
@@ -48,6 +54,9 @@ rollup -f iife --sourcemap inline -- src/app.js > build/app.js
 # with a sourcemap in a separate file
 rollup -f iife --globals jquery:jQuery,angular:ng \
   -i src/app.js -o build/app.js -m build/app.js.map
+
+# passing values via `process.env`
+rollup -c --environment INCLUDE_DEPS,BUILD:production
 ```
 
 If using the `-c` or `--config` option, the config file should look something like:
@@ -60,6 +69,14 @@ export default {
   plugins: [ babel() ],
   format: 'umd'
 };
+```
+
+If using the `--environment` option, values are available via `process.env`:
+
+```js
+// using the example above
+process.env.INCLUDE_DEPS === 'true' // always a string
+process.env.BUILD === 'production'
 ```
 
 > Note: to use rollup-plugin-babel, you need `babel` and `babel-preset-es2015-rollup` installed as dev-dependencies and babel needs to be configured to use the `es2015-rollup` preset. ([Reference](https://github.com/rollup/rollup-plugin-babel#configuring-babel))
