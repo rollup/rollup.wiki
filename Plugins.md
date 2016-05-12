@@ -13,6 +13,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
+* [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
