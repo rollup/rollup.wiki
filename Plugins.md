@@ -34,7 +34,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
-
+* [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
 
 ## Using plugins
 
