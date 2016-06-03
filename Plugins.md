@@ -6,9 +6,8 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
-* [buble](https://gitlab.com/Rich-Harris/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
-* [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
+* [buble](https://gitlab.com/Rich-Harris/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
@@ -18,9 +17,11 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
+* [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
+* [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
 * [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
@@ -34,7 +35,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
-* [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
+
 
 ## Using plugins
 
