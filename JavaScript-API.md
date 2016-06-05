@@ -64,6 +64,8 @@ rollup.rollup({
 }).then(...)
 ```
 
+Alternatively, provide a `Function` that takes an `id` and returns `true` (external) or `false` (not external).
+
 ### onwarn
 
 `Function` that will intercept warning messages. If not supplied, warnings will be deduplicated and printed to the console.
