@@ -38,6 +38,10 @@ Returns a Promise that resolves with a `bundle`. The following `options` are sup
 
 ### external
 
+Either...
+
+`Function` that takes an `id` and returns `true` (external) or `false` (not external), or...
+
 `Array` of strings. A list of IDs of modules that should remain external to the bundle. The IDs should be either:
 
 1. the name of an external dependency
@@ -63,8 +67,6 @@ rollup.rollup({
   ]
 }).then(...)
 ```
-
-Alternatively, provide a `Function` that takes an `id` and returns `true` (external) or `false` (not external).
 
 ### onwarn
 
