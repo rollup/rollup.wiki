@@ -99,16 +99,34 @@ rollup -c myotherconfig.js
 The config file itself is simply a JavaScript module:
 
 ```js
-import babel from 'rollup-plugin-babel';
+import buble from 'rollup-plugin-buble';
 
 export default {
   entry: 'src/main.js',
   dest: 'dist/bundle.js',
   format: 'umd',
-  plugins: [ babel() ]
+  plugins: [ buble() ]
 };
 ```
 
 (You can also use `require()` and `module.exports` syntax if you prefer.)
 
 Any options specified via the command line will override the equivalent options in the config file – so in the example above, `rollup -c -f cjs -o dist/bundle.cjs.js` would write a CommonJS file to `dist/bundle.cjs.js`.
+
+### Targets
+
+A config file can have multiple *targets*, enabling you to generate (for example) a CommonJS build, a UMD build and an ES build from the same bundle, without duplicating work:
+
+```js
+import buble from 'rollup-plugin-buble';
+
+export default {
+  entry: 'src/main.js',
+  plugins: [ buble() ],
+  targets: [
+    { dest: 'dist/bundle.cjs.js', format: 'cjs' },
+    { dest: 'dist/bundle.umd.js', format: 'umd' },
+    { dest: 'dist/bundle.es6.js', format: 'es6' },
+  ]
+};
+```
