@@ -18,6 +18,7 @@ rollup [options] <entry file>
 
 * `-v`, `--version` – show version number
 * `-c`, `--config` - Use this config file (if argument is used but value is unspecified, defaults to rollup.config.js)
+* `-w`, `--watch` – Watch files in bundle and rebuild on changes
 * `-i`, `--input` – input (alternative to &lt;entry file&gt;)
 * `-o`, `--output` – output (if absent, prints to stdout. See note 1)
 * `-f`, `--format` – the output format (see [format](https://github.com/rollup/rollup/wiki/JavaScript-API#format))
