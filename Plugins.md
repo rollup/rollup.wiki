@@ -37,6 +37,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
+* [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
 
 
