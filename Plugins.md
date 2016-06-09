@@ -4,6 +4,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 ## List of plugins
 
 * [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
+* [ascii](https://github.com/mbostock/rollup-plugin-ascii) – rewrite non-ASCII characters in string literals
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
