@@ -90,6 +90,11 @@ rollup({
 }).then(...);
 ```
 
+### acorn
+
+Any options that should be passed through to Acorn, such as `reserved: true`.
+
+
 ## bundle.generate( options )
 
 Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
