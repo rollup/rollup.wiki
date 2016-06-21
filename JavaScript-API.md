@@ -11,7 +11,7 @@ rollup.rollup({
 }).then( function ( bundle ) {
   // Generate bundle + sourcemap
   var result = bundle.generate({
-    // output format - 'amd', 'cjs', 'es6', 'iife', 'umd'
+    // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
     format: 'cjs'
   });
 
@@ -105,7 +105,7 @@ Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sour
 
 * `amd` – Asychronous Module Definition, used with module loaders like RequireJS
 * `cjs` – CommonJS, suitable for Node and Browserify/Webpack
-* `es6` (default) – Keep the bundle as an ES6 file
+* `es` (default) – Keep the bundle as an ES module file
 * `iife` – A self-executing function, suitable for inclusion as a `<script>` tag
 * `umd` – Universal Module Definition, works as `amd`, `cjs` and `iife` all in one
 
