@@ -93,8 +93,13 @@ To use a config file, use the `--config` or `-c` option:
 # current directory is used...
 rollup -c
 
-# ...but you can specify a particular file:
+# ...but you can specify a particular file...
 rollup -c myotherconfig.js
+
+# ...or a package installed via npm – in this
+# case Rollup will look for either `awesome-plugins`
+# or `rollup-config-awesome-plugins`
+rollup -c node:awesome-plugins
 ```
 
 The config file itself is simply a JavaScript module:
