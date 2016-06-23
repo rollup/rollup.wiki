@@ -64,6 +64,7 @@ Consult each plugin's documentation for detailed documentation.
 
 Your plugin package should export a function that returns an object with one or more of the following properties:
 
+* `name` – the name of the plugin, for use in error messages and warnings
 * `options` – a function that replaces or manipulates the options object passed to `rollup.rollup`
 * `load` – a custom `id => code` loader. Returning `null` or `undefined` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning any other falsy value signals that `importee` should be treated as an external module and not included in the bundle.
