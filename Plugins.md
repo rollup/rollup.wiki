@@ -33,6 +33,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
+* [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
