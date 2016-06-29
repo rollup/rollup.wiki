@@ -42,6 +42,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
+* [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 
 
 ## Using plugins
