@@ -90,6 +90,10 @@ rollup({
 }).then(...);
 ```
 
+### treeshake
+
+Whether or not to apply tree-shaking. It's recommended that you omit this option (defaults to `treeshake: true`), unless you discover a bug caused by the tree-shaking algorithm in which case use `treeshake: false` once you've filed an issue!
+
 ### acorn
 
 Any options that should be passed through to Acorn, such as `reserved: true`.
