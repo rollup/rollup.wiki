@@ -11,7 +11,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [buble](https://gitlab.com/Rich-Harris/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
-* [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert .cjsx and .coffee to JS
+* [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
