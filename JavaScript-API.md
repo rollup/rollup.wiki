@@ -68,6 +68,40 @@ rollup.rollup({
 }).then(...)
 ```
 
+### paths
+
+`Function` that takes an ID and returns a path, or `Object` of `id: path` pairs. Where supplied, these paths will be used in the generated bundle instead of the module ID, allowing you to (for example) load dependencies from a CDN:
+
+```js
+// app.js
+import d3 from 'd3';
+d3.selectAll('p').style('color', 'purple');
+// ...
+
+// rollup.config.js
+export default {
+  src: 'app.js',
+  dest: 'bundle.js',
+  format: 'amd',
+  external: [ 'd3' ],
+  paths: {
+    d3: 'https://d3js.org/d3.v4.min.js'
+  }
+};
+
+// bundle.js
+define(['https://d3js.org/d3.v4.min.js'], function (d3) {
+
+  'use strict';
+
+  d3 = 'default' in d3 ? d3['default'] : d3;
+
+  d3.selectAll('p').style('color', 'purple');
+  // ...
+
+});
+```
+
 ### onwarn
 
 `Function` that will intercept warning messages. If not supplied, warnings will be deduplicated and printed to the console.
