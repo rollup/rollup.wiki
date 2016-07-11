@@ -74,8 +74,8 @@ rollup.rollup({
 
 ```js
 // app.js
-import d3 from 'd3';
-d3.selectAll('p').style('color', 'purple');
+import { selectAll } from 'd3';
+selectAll('p').style('color', 'purple');
 // ...
 
 // rollup.config.js
@@ -91,10 +91,6 @@ export default {
 
 // bundle.js
 define(['https://d3js.org/d3.v4.min.js'], function (d3) {
-
-  'use strict';
-
-  d3 = 'default' in d3 ? d3['default'] : d3;
 
   d3.selectAll('p').style('color', 'purple');
   // ...
