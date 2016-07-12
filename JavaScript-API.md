@@ -11,7 +11,7 @@ rollup.rollup({
 }).then( function ( bundle ) {
   // Generate bundle + sourcemap
   var result = bundle.generate({
-    // output format - 'amd', 'cjs', 'es6', 'iife', 'umd'
+    // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
     format: 'cjs'
   });
 
