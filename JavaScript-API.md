@@ -2,18 +2,24 @@ Rollup exports an object with a single method, `rollup`:
 
 ```js
 var rollup = require( 'rollup' );
+// used to track the cache for subsequent bundles
+var cache;
 
 rollup.rollup({
   // The bundle's starting point. This file will be
   // included, along with the minimum necessary code
   // from its dependencies
-  entry: 'main.js'
+  entry: 'main.js',
+  // if you have a bundle you want to re-use (e.g., when using a watcher to rebuild as files change),
+  // you can tell rollup use a previous bundle as its starting point
+  cache: cache
 }).then( function ( bundle ) {
   // Generate bundle + sourcemap
   var result = bundle.generate({
     // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
     format: 'cjs'
   });
+  cache = bundle;
 
   fs.writeFileSync( 'bundle.js', result.code );
 
@@ -35,6 +41,10 @@ Returns a Promise that resolves with a `bundle`. The following `options` are sup
 ### entry
 
 `String` **required** The bundle's entry point (e.g. your `main.js` or `app.js` or `index.js`)
+
+### cache
+
+`Object` A previous bundle. Use it to speed up subsequent bundles :).
 
 ### external
 
