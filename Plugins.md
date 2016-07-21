@@ -45,6 +45,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile vue components
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
+* [angular](https://github.com/cebor/rollup-plugin-angular) - angular2 template and styles inliner
 
 ## Using plugins
 
