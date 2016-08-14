@@ -50,6 +50,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
 * [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
+* [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 
 ## Using plugins
 
