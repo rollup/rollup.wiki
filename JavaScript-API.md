@@ -143,6 +143,11 @@ Whether or not to apply tree-shaking. It's recommended that you omit this option
 Any options that should be passed through to Acorn, such as `reserved: true`.
 
 
+### context
+
+By default, the context of a module – i.e., the value of `this` at the top level – is `undefined`. In rare cases you might need to change this to something else, like `'window'`.
+
+
 ## bundle.generate( options )
 
 Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
