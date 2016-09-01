@@ -82,7 +82,7 @@ Your plugin package should export a function that returns an object with one or 
 * `load` – a custom `id => code` loader. Returning `null` or `undefined` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning any other falsy value signals that `importee` should be treated as an external module and not included in the bundle.
 * `transform` – a `source => code` or `source => { code, map }` module transformer function
-* `transformBundle` – a `source => code` or `source => { code, map }` bundle transformer function
+* `transformBundle` – a `( source, { format } ) => code` or `( source, { format } ) => { code, map }` bundle transformer function
 * `intro` – a function for generating intro text
 * `outro` – a function for generating outro text
 * `banner` – a string, or a function that returns a string
