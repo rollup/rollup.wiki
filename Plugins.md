@@ -12,6 +12,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [buble](https://gitlab.com/Rich-Harris/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
+* [cleanup](https://github.com/aMarCruz/rollup-plugin-cleanup) – trim trailing spaces, compact empty lines, and normalize line endings.
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
@@ -35,7 +36,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
-* [pug](https://github.com/aMarCruz/rollup-plugin-pug) - Rollup plugin that transforms pug (jade) templates in es6 modules
+* [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` and `.jade` templates in es6 modules
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
 * [relink](https://github.com/sebastian-software/rollup-plugin-relink) - copies and adjusts asset references to new relative location in destination folder
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
