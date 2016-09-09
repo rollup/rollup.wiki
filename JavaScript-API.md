@@ -199,7 +199,7 @@ var code = bundle.generate({
   moduleId: 'my-bundle'
 }).code;
 
-// -> define(['my-bundle'],...
+// -> define('my-bundle',...
 ```
 
 ### moduleName
