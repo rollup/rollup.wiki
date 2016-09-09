@@ -50,7 +50,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
-* [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue 1.0 components
+* [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue components
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
