@@ -99,6 +99,7 @@ More properties may be supported in future, as and when they prove necessary.
 - Use asynchronous methods when it is possible.
 - Document your plugin in English.
 - Make sure your plugin outputs correct source mappings if appropriate.
+- If your plugin uses 'virtual modules' (e.g. for helper functions), prefix the module ID with `\0`. This prevents other plugins from trying to process it
 
 Transformer plugins (i.e. those that return a `transform` function for e.g. transpiling non-JS files) should support `options.include` and `options.exclude`, both of which can be a minimatch pattern or an array of minimatch patterns. If `options.include` is omitted or of zero length, files should be included by default; otherwise they should only be included if the ID matches one of the patterns.
 
