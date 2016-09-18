@@ -243,6 +243,10 @@ var code = bundle.generate({
 }).code;
 ```
 
+### interop
+
+`Boolean` whether or not to add an 'interop block'. By default (`interop: true`), for safety's sake, Rollup will assign any external dependencies' `default` exports to a separate variable if it's necessary to distinguish between default and named exports. This generally only applies if your external dependencies were transpiled (for example with Babel) – if you're sure you don't need it, you can save a few bytes with `interop: false`.
+
 ### banner/footer
 
 `String` A string to prepend/append to the bundle. (Note: `banner` and `footer` options will not break sourcemaps)
