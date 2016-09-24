@@ -17,6 +17,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – A proxy for conditionally executing rollup plugins
+* [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
@@ -30,6 +31,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.template's 
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
+* [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
@@ -44,6 +46,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
+* [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
