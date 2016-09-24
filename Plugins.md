@@ -26,6 +26,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
+* [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.template's 
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
