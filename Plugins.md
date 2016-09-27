@@ -32,9 +32,11 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.template's 
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
 * [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
+* [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
+* [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
 * [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
 * [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
@@ -59,8 +61,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
-* [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
-* [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
+
 
 ## Using plugins
 
