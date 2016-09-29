@@ -9,4 +9,6 @@ If you're new to Rollup, here's what you need to know:
 * ...but you can also use the [[JavaScript API]]...
 * ...or a plugin for your [build tool](Build tools) of choice
 
+To get up and running quickly, follow the [[Quickstart Tutorial]].
+
 If you're experiencing problems, check the [[Troubleshooting]] page or [raise an issue](https://github.com/rollup/rollup/issues)!
