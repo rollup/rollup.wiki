@@ -4,6 +4,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 ## List of plugins
 
 * [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
+* [amd](https://github.com/piuccio/rollup-plugin-amd) - convert AMD modules to ES6
 * [angular](https://github.com/cebor/rollup-plugin-angular) - angular2 template and styles inliner
 * [ascii](https://github.com/mbostock/rollup-plugin-ascii) – rewrite non-ASCII characters in string literals
 * [async](https://github.com/leebyron/rollup-plugin-async) - replaces async functions with generators for use in modern browsers or most versions of node.js
