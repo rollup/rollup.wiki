@@ -49,6 +49,8 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
+* [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
+* [scss](https://github.com/thgh/rollup-plugin-scss) - import and compile multiple .scss, .sass and .css files
 * [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
@@ -61,7 +63,6 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue components
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
-* [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
 
 
 ## Using plugins
