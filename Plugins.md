@@ -44,6 +44,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` and `.jade` templates in es6 modules
+* [pug-html](https://github.com/tycho01/rollup-plugin-pug-html) - import Pug templates as HTML strings (converts to html at build time, unlike the above)
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
 * [relink](https://github.com/sebastian-software/rollup-plugin-relink) - copies and adjusts asset references to new relative location in destination folder
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
