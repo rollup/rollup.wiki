@@ -17,7 +17,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
-* [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – A proxy for conditionally executing rollup plugins
+* [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
