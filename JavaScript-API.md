@@ -153,6 +153,11 @@ By default, the context of a module – i.e., the value of `this` at the top lev
 Same as `options.context`, but per-module – can either be an object of `id: context` pairs, or an `id => context` function.
 
 
+### legacy
+
+Adds support for very old environments like IE8, at the cost of some extra code.
+
+
 ## bundle.generate( options )
 
 Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
