@@ -45,3 +45,12 @@ But Rollup has to be conservative about what code it removes in order to guarant
 Because static analysis in a dynamic language like JavaScript is hard, there will occasionally be false positives. Lodash is a good example of a module that *looks* like it has lots of side-effects, even in places that it doesn't. You can often mitigate those false positives by importing submodules (e.g. `import map from 'lodash-es/map'` rather than `import { map } from 'lodash-es'`).
 
 Rollup's static analysis will improve over time, but it will never be perfect in all cases – that's just JavaScript.
+
+
+## [name] is not exported by [module]
+
+Occasionally you will see an error message like this:
+
+> Module /path/to/foo.js does not export bar (imported by /path/to/baz.js)
+
+Import declarations must have corresponding export declarations in the imported module. This error frequently occurs with CommonJS modules converted by [rollup-plugin-commonjs](https://github.com/rollup/rollup-plugin-commonjs), which makes a reasonable attempt to generate named exports from the CommonJS code but won't always succeed, because the freewheeling nature of CommonJS is at odds with the rigorous approach we benefit from in JavaScript modules. It can be solved by using the [namedExports](https://github.com/rollup/rollup-plugin-commonjs#custom-named-exports) option, which allows you to manually fill in the information gaps.
