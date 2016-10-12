@@ -4,6 +4,8 @@ What we want is for everyone to use ES2015 modules! ([Here are a few reasons why
 
 **`jsnext:main` is how we get there.**
 
+(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) have switched from using `jsnext:main` to using `module`, but aside from the new name, the idea is the same.)
+
 `jsnext:main` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
 
 Typically, a library will be accompanied with a `package.json` file (this is mandatory if you're publishing on npm, for example). That file will often specify a `main` property - something like this:
