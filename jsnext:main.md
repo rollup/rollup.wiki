@@ -4,7 +4,7 @@ What we want is for everyone to use ES2015 modules! ([Here are a few reasons why
 
 **`jsnext:main` is how we get there.**
 
-(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) have switched from using `jsnext:main` to using `module`, but aside from the new name, the idea is the same.)
+(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) and Webpack 2 treat `module` the same as `jsnext:main`. If in doubt, use both!)
 
 `jsnext:main` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
 
@@ -32,6 +32,13 @@ But for ES2015-aware tools like Rollup, using the CommonJS (or Universal Module 
 ```
 
 Now we're cooking with gas - `my-package` continues to work for everyone using legacy module formats, but people using ES2015 module bundlers such as Rollup don't have to compromise. Everyone wins!
+
+
+## Wait, it just means `import` and `export` – not other future JavaScript features?
+
+Yes. If you're using things like arrow functions and classes (or more exotic features like decorators and object spread), you should transpile them if you want your library to work in environments that don't support those features. Otherwise, whoever uses your library will have to transpile it themselves, including configuring their transpiler to handle your code, which might involve esoteric transforms and conflicting versions of Babel.
+
+It's a frequent source of frustration. Be a responsible library author and ship code that actually runs in the environments you support!
 
 
 ## We need your help!
