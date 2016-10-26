@@ -20,6 +20,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
+* [file-as-blob](https://gitlab.com/IvanSanchez/rollup-plugin-file-as-blob) – import any (binary) file as a `blob:` URL
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
 * [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
