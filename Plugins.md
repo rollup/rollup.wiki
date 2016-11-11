@@ -48,6 +48,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` templates in es6 modules with sourceMap support and runtime auto-import or static HTML strings.
 * [pug-html](https://github.com/tycho01/rollup-plugin-pug-html) - import Pug templates as HTML strings (converts to html at build time, unlike the above)
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
+* [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 * [relink](https://github.com/sebastian-software/rollup-plugin-relink) - copies and adjusts asset references to new relative location in destination folder
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
