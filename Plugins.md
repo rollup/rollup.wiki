@@ -51,6 +51,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 * [relink](https://github.com/sebastian-software/rollup-plugin-relink) - copies and adjusts asset references to new relative location in destination folder
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
+* [post-replace](https://github.com/epiloque/rollup-plugin-post-replace) - replace occurrences of a set of strings after bundling
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
