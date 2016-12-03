@@ -68,6 +68,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue components
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
+* [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 
 
