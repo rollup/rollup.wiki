@@ -98,7 +98,7 @@ Your plugin package should export a function that returns an object with one or 
 * `options` – a function that replaces or manipulates the options object passed to `rollup.rollup`
 * `load` – a custom `id => code` loader. Returning `null` or `undefined` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning any other falsy value signals that `importee` should be treated as an external module and not included in the bundle.
-* `transform` – a `source => code` or `source => { code, map }` module transformer function
+* `transform` – a `source, id => code` or `source, id => { code, map }` module transformer function
 * `transformBundle` – a `( source, { format } ) => code` or `( source, { format } ) => { code, map }` bundle transformer function
 * `ongenerate` - Function hook called when `bundle.generate()` is being executed. Receives `.generate()` options along with the underlying `Bundle` object.
 * `onwrite` - Function hook called when `bundle.write()` is being executed, after the file has been written to disk. Receives `.write()` options along with the underlying `Bundle` object.
