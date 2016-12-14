@@ -51,7 +51,7 @@ Rollup's static analysis will improve over time, but it will never be perfect in
 
 Occasionally you will see an error message like this:
 
-> Module /path/to/foo.js does not export bar (imported by /path/to/baz.js)
+> 'foo' is not exported by bar.js (imported by baz.js)
 
 Import declarations must have corresponding export declarations in the imported module. For example, if you have `import a from './a.js'` in a module, and a.js doesn't have an `export default` declaration, or `import {foo} from './b.js'`, and b.js doesn't export `foo`, Rollup cannot bundle the code.
 
