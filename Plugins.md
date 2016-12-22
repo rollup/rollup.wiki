@@ -32,10 +32,11 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
-* [jst](https://github.com/btd/rollup-plugin-jst) - compile _.template's 
+* [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
-* [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
 * [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
+* [license](https://github.com/mjeanroy/rollup-plugin-license) – add a license banner, including 3rd party licenses
+* [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
