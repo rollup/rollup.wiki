@@ -2,9 +2,9 @@ Right now, most libraries are distributed as one or more of the following: AMD, 
 
 What we want is for everyone to use ES2015 modules! ([Here are a few reasons why they're better.](ES6-modules))
 
-**`jsnext:main` is how we get there.**
+**`module` entry point is how we get there.**
 
-(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) and Webpack 2 treat `module` the same as `jsnext:main`. If in doubt, use both!)
+(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) and Webpack 2 treat `module` the same as `jsnext:main`. `module` is an upcoming node.js standard, so it's better to use `module` instead of `jsnext:main`)
 
 `jsnext:main` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
 
