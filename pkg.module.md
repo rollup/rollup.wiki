@@ -2,13 +2,13 @@ Right now, most libraries are distributed as one or more of the following: AMD, 
 
 What we want is for everyone to use ES2015 modules! ([Here are a few reasons why they're better.](ES6-modules))
 
-**`module` entry point is how we get there.**
+**`pkg.module` is how we get there.**
 
-(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) and Webpack 2 treat `module` the same as `jsnext:main`. `module` is an upcoming node.js standard, so it's better to use `module` instead of `jsnext:main`)
+(Note: Tools such as [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) and Webpack 2 treat `jsnext:main` and `module` interchangeably. They're the same thing, except that `module` is more likely to become standardised.)
 
-`jsnext:main` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
+`pkg.module` will point to a module that has *ES2015 module syntax* but otherwise *only syntax features that node supports*.
 
-Typically, a library will be accompanied with a `package.json` file (this is mandatory if you're publishing on npm, for example). That file will often specify a `main` property - something like this:
+Typically, a library will be accompanied with a `package.json` file (this is mandatory if you're publishing on npm, for example). That file will often specify a `pkg.main` property - something like this:
 
 ```js
 {
@@ -27,7 +27,7 @@ But for ES2015-aware tools like Rollup, using the CommonJS (or Universal Module 
   "name": "my-package",
   "version": "0.1.0",
   "main": "dist/my-package.umd.js",
-  "jsnext:main": "dist/my-package.es2015.js"
+  "module": "dist/my-package.es2015.js"
 }
 ```
 
@@ -45,4 +45,4 @@ It's a frequent source of frustration. Be a responsible library author and ship 
 
 The [dark days of JavaScript dependency management](https://medium.com/@trek/last-week-i-had-a-small-meltdown-on-twitter-about-npms-future-plans-around-front-end-packaging-b424dd8d367a) are coming to an end, but it won't happen by itself.
 
-If you're writing a package, strongly consider using `jsnext:main`. And lobby (politely!) the developers of your favourite libraries to do the same thing. Once we have a critical mass, we can abandon the legacy formats once and for all, and move on to solving more interesting problems.
+If you're writing a package, strongly consider using `pkg.module`. And lobby (politely!) the developers of your favourite libraries to do the same thing. Once we have a critical mass, we can abandon the legacy formats once and for all, and move on to solving more interesting problems.
