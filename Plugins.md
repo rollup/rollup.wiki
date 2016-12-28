@@ -34,6 +34,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
+* [legacy](https://github.com/rollup/rollup-plugin-legacy) – add `export` declarations to legacy scripts that declare globals
 * [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 * [license](https://github.com/mjeanroy/rollup-plugin-license) – add a license banner, including 3rd party licenses
 * [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
