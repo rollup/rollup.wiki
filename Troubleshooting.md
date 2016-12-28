@@ -101,3 +101,28 @@ export default (function foo () {
   // ...
 }())
 ```
+
+
+## Treating [module] as external dependency
+
+Rollup will only resolve *relative* module IDs by default. This means that an import statement like this...
+
+```js
+import moment from 'moment';
+```
+
+...won't result in `moment` being included in your bundle – instead, it will be an external dependency that is required at runtime. If that's what you want, you can suppress this warning with the `external` option, which makes your intentions explicit:
+
+```js
+// rollup.config.js
+export default {
+  entry: 'src/index.js',
+  dest: 'bundle.js',
+  format: 'cjs',
+  external: [ 'moment' ] // <-- suppresses the warning
+};
+```
+
+If you *do* want to include the module in your bundle, you need to tell Rollup how to find it. In most cases, this is a question of using [rollup-plugin-node-resolve(https://github.com/rollup/rollup-plugin-node-resolve).
+
+Some modules, like `events` or `util`, are built in to Node.js. If you want to include those (for example, so that your bundle runs in the browser), you may need to include [rollup-plugin-node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins).
