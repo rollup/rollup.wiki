@@ -63,3 +63,41 @@ This error frequently occurs with CommonJS modules converted by [rollup-plugin-c
 In a JavaScript module, `this` is `undefined` at the top level (i.e., outside functions). Because of that, Rollup will rewrite any `this` references to `undefined` so that the resulting behaviour matches what will happen when modules are natively supported.
 
 There are occasional valid reasons for `this` to mean something else. If you're getting errors in your bundle, you can use `options.context` and `options.moduleContext` to change this behaviour.
+
+
+## Ambiguous default export
+
+This warning is given when Rollup encounters a default export that *looks* like a function declaration, but is in fact parsed as a call expression:
+
+```js
+export default function foo () {
+  // this looks like a function declaration, but it isn't!
+}
+
+(function iife () {
+  // `foo` is immediately invoked because the parentheses
+  // around this block turn it into a function expression
+}())
+```
+
+If you want to export the function declaration, separate the declaration from the export:
+
+```js
+function foo () {
+  // ...
+}
+
+export default foo;
+```
+
+If you want to export the call expression but suppress the warning, wrap the function expression in parentheses to eliminate the ambiguity:
+
+```js
+export default (function foo () {
+  // ...
+})
+
+(function iife () {
+  // ...
+}())
+```
