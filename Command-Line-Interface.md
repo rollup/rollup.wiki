@@ -80,7 +80,7 @@ process.env.INCLUDE_DEPS === 'true' // always a string
 process.env.BUILD === 'production'
 ```
 
-> Note: to use rollup-plugin-babel, you need `babel` and `babel-preset-es2015-rollup` installed as dev-dependencies and babel needs to be configured to use the `es2015-rollup` preset. ([Reference](https://github.com/rollup/rollup-plugin-babel#configuring-babel))
+> Note: Using rollup-plugin-babel requires installing a babel preset and some setup. See https://github.com/rollup/rollup-plugin-babel#configuring-babel for more details.
 
 ## Using a config file
 
