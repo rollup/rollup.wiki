@@ -42,6 +42,6 @@ The ES6 module syntax is designed in such a way that a bundler can be much smart
 
 Right now, most libraries are not distributed as ES6 modules. If you install a package from npm, there's a good chance it uses CommonJS, but that's about as good a guarantee as you'll get.
 
-For Rollup to work its magic, it needs the library to be written in ES6 modules. The library's package.json file should use the [[jsnext:main]] field to point to the main file - see [d3-jsnext](https://github.com/rollup/d3-jsnext/blob/0fcfe6e195f14c07d6b94f67e373e23f3da1cbbc/package.json#L4) for an example.
+For Rollup to work its magic, it needs the library to be written in ES6 modules. The library's package.json file should use the [[module|pkg.module]] field to point to the main file.
 
 Until all the libraries you use are available as ES6 modules, you can use Rollup to generate a CommonJS or AMD bundle, which you can then feed into something like Browserify or the RequireJS optimiser. Obviously that sucks, but you can help by making your own packages ES6-compliant and lobbying the authors of your favourite libraries to do likewise!
