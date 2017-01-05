@@ -42,13 +42,19 @@ rollup.rollup({
 
 Returns a Promise that resolves with a `bundle`. The following `options` are supported (only `entry` is required):
 
+------------
+
 ### entry
 
 `String` **required** The bundle's entry point (e.g. your `main.js` or `app.js` or `index.js`)
 
+------------
+
 ### cache
 
 `Object` A previous bundle. Use it to speed up subsequent bundles :).
+
+------------
 
 ### external
 
@@ -82,6 +88,8 @@ rollup.rollup({
 }).then(...)
 ```
 
+------------
+
 ### paths
 
 `Function` that takes an ID and returns a path, or `Object` of `id: path` pairs. Where supplied, these paths will be used in the generated bundle instead of the module ID, allowing you to (for example) load dependencies from a CDN:
@@ -111,7 +119,7 @@ define(['https://d3js.org/d3.v4.min.js'], function (d3) {
 
 });
 ```
-
+------------
 ### onwarn
 
 `Function` that will intercept warning messages. If not supplied, warnings will be deduplicated and printed to the console.
@@ -144,6 +152,7 @@ onwarn ({ loc, frame, message }) {
   }
 }
 ```
+------------
 
 ### plugins
 
@@ -163,33 +172,44 @@ rollup({
 }).then(...);
 ```
 
+------------
+
 ### treeshake
 
 Whether or not to apply tree-shaking. It's recommended that you omit this option (defaults to `treeshake: true`), unless you discover a bug caused by the tree-shaking algorithm in which case use `treeshake: false` once you've filed an issue!
+
+------------
 
 ### acorn
 
 Any options that should be passed through to Acorn, such as `reserved: true`.
 
+------------
 
 ### context
 
 By default, the context of a module – i.e., the value of `this` at the top level – is `undefined`. In rare cases you might need to change this to something else, like `'window'`.
 
+------------
 
 ### moduleContext
 
 Same as `options.context`, but per-module – can either be an object of `id: context` pairs, or an `id => context` function.
 
+------------
 
 ### legacy
 
 Adds support for very old environments like IE8, at the cost of some extra code.
 
+<br><br>
+<br><br>
 
 ## bundle.generate( options )
 
 Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
+
+------------
 
 ### format
 
@@ -200,6 +220,8 @@ Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sour
 * `es` (default) – Keep the bundle as an ES module file
 * `iife` – A self-executing function, suitable for inclusion as a `<script>` tag
 * `umd` – Universal Module Definition, works as `amd`, `cjs` and `iife` all in one
+
+------------
 
 ### exports
 
@@ -228,6 +250,9 @@ var yourMethod = require( 'your-lib' ).yourMethod;
 var yourLib = require( 'your-lib' )['default'];
 ```
 
+------------
+
+
 ### moduleId
 
 `String` An ID to use for AMD/UMD bundles:
@@ -241,6 +266,8 @@ var code = bundle.generate({
 // -> define('my-bundle',...
 ```
 
+------------
+
 ### moduleName
 
 `String` The name to use for the module for UMD/IIFE bundles (**required** for bundles with exports):
@@ -253,6 +280,8 @@ var code = bundle.generate({
 
 // -> var MyBundle = (function () {...
 ```
+
+------------
 
 ### globals
 
@@ -271,6 +300,8 @@ var code = bundle.generate({
 
 Alternatively, supply a function that will turn an external module ID into a global.
 
+------------
+
 ### indent
 
 `String` the indent string to use, for formats that require code to be indented (AMD, IIFE, UMD). Can also be `false` (no indent), or `true` (the default – auto-indent)
@@ -282,9 +313,13 @@ var code = bundle.generate({
 }).code;
 ```
 
+------------
+
 ### interop
 
 `Boolean` whether or not to add an 'interop block'. By default (`interop: true`), for safety's sake, Rollup will assign any external dependencies' `default` exports to a separate variable if it's necessary to distinguish between default and named exports. This generally only applies if your external dependencies were transpiled (for example with Babel) – if you're sure you don't need it, you can save a few bytes with `interop: false`.
+
+------------
 
 ### banner/footer
 
@@ -298,6 +333,8 @@ var code = bundle.generate({
 }).code;
 ```
 
+------------
+
 ### intro/outro
 
 `String` Similar to `banner` and `footer`, except that the code goes *inside* any format-specific wrapper
@@ -309,12 +346,16 @@ var code = bundle.generate({
 }).code;
 ```
 
+------------
+
 ### sourceMap
 
 Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
 
 * `map.toString()` – shorthand for `JSON.stringify( map )`
 * `map.toUrl()` – generates a data URI, suitable for appending to a file
+
+------------
 
 ### sourceMapFile
 
@@ -335,6 +376,8 @@ fs.writeFileSync( 'dist/bundle.js', result.code +
 fs.writeFileSync( 'dist/bundle.js.map', result.map.toString() );
 ```
 
+------------
+
 ### useStrict
 
 `true` or `false` (defaults to `true`) – whether to include the 'use strict' pragma at the top of generated non-ES6 bundles. Strictly-speaking (geddit?), ES6 modules are *always* in strict mode, so you shouldn't disable this without good reason.
@@ -345,7 +388,8 @@ var result = bundle.generate({
   useStrict: false
 });
 ```
-
+<br><br>
+<br><br>
 
 ## bundle.write( options )
 
@@ -353,11 +397,13 @@ Similar to `bundle.generate`, except that it writes the file (and accompanying s
 
 The options are as per `bundle.generate`, with one additional required option, `dest`, and two slightly different options, `sourceMap` and `sourceMapFile`:
 
+------------
 
 ### dest
 
 The file to write to. If `options.sourceMap === true`, two files will be created – `dest` and `dest + '.map`.
 
+------------
 
 ### sourceMap
 
@@ -380,6 +426,7 @@ bundle.write({
 });
 ```
 
+------------
 
 ### sourceMapFile
 
