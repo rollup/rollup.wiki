@@ -116,6 +116,35 @@ define(['https://d3js.org/d3.v4.min.js'], function (d3) {
 
 `Function` that will intercept warning messages. If not supplied, warnings will be deduplicated and printed to the console.
 
+Warnings are objects with at minimum a `code` and a `message` property, meaning you can control how different kinds of warnings are handled:
+
+```js
+onwarn ( warning ) {
+  // skip certain warnings
+  if ( warning.code === 'UNUSED_EXTERNAL_IMPORT' ) return;
+
+  // throw on others
+  if ( warning.code === 'NON_EXISTENT_EXPORT' ) throw new Error( warning.message );
+
+  // console.warn everything else
+  console.warn( warning.message );
+}
+```
+
+Many warnings also have a `loc` property and a `frame` allowing you to locate the source of the warning:
+
+```js
+onwarn ({ loc, frame, message }) {
+  // print location if applicable
+  if ( loc ) {
+    console.warn( `${loc.file} (${loc.line}:${loc.column}) ${message}` );
+    if ( frame ) console.warn( frame );
+  } else {
+    console.warn( message );
+  }
+}
+```
+
 ### plugins
 
 `Array` of plugin objects (or a single plugin object) – see [[Plugins]] for more information.
