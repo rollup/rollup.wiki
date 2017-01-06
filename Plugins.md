@@ -111,6 +111,29 @@ Your plugin package should export a function that returns an object with one or 
 
 More properties may be supported in future, as and when they prove necessary.
 
+### Warnings and errors
+
+Inside a `transform` function, you can use `this.warn(warning[, pos])` to provide feedback in a standard form.
+
+The `warning` argument can be a string or a warning object with (at minimum) a `message` property:
+
+```js
+// these are equivalent
+this.warn( 'hmm...' );
+this.warn({ message: 'hmm...' });
+```
+
+Use the second form if you need to add additional properties to your warning object.
+
+Rollup will augment the warning object with `plugin` (the plugin name), `code` (`PLUGIN_WARNING`) and `id` (the file being transformed) properties.
+
+The `pos` argument is a character index where the warning was raised. If present, Rollup will augment the warning object with `pos`, `loc` (a standard `{ file, line, column }` object) and `frame` (a snippet of code showing the error).
+
+These warnings will be printed by the CLI just like internally-generated warnings (except with the plugin name), or captured by custom `onwarn` handlers.
+
+You can also use `this.error(err[, pos])` in exactly the same way, the difference being that it will abort the bundling process.
+
+
 ### Advanced loaders and transformers
 
 The `load` hook can optionally return a `{ code, ast }` object. The `ast` must be a standard ESTree AST with `start` and `end` properties for each node.
