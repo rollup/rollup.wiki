@@ -25,6 +25,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
 * [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
+* [git-version](https://gitlab.com/IvanSanchez/rollup-plugin-git-version) - include the git branch and rev when doing `import {version} from 'package.json'`
 * [gzip](https://github.com/kryops/rollup-plugin-gzip) - create a compressed `.gz` artifact for your bundle
 * [hash](https://github.com/phamann/rollup-plugin-hash) – generate output files with unique hashes
 * [html](https://github.com/bdadam/rollup-plugin-html) - import html files as strings into code
