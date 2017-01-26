@@ -4,7 +4,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
  * [JS transpilation plugins](#js-transpilation-plugins)
  * [JS module plugins](#js-module-plugins)
  * [Framework plugins](#framework-plugins)
- * [CSS & templating plugins](#css--templating-plugins
+ * [CSS & templating plugins](#css--templating-plugins)
  * [External file plugins](#external-file-plugins)
  * [Text replacement](#text-replacement)
  * [Linting & code QA](#linting--code-qa)
