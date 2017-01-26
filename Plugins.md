@@ -34,7 +34,9 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 
 These plugins control the behaviour of modules: dependencies, imports, exports, and where to look for external modules.
 
+* [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
 * [amd](https://github.com/piuccio/rollup-plugin-amd) - convert AMD modules to ES6
+* [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [ignore](https://github.com/alexlur/rollup-plugin-ignore) - ignore modules by replacing them with an empty object
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
@@ -128,9 +130,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 
 Plugins for controlling the Rollup workflow itself.
 
-* [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
-* [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
