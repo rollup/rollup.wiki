@@ -10,7 +10,7 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
  * [Linting & code QA](#linting--code-qa)
  * [Output & prettifying](#output--prettifying)
  * [Workflow plugins](#workflow-plugins)
-
+* [Creating plugins](#creating-plugins)
 
 ## List of plugins
 
