@@ -45,4 +45,4 @@ It's a frequent source of frustration. Be a responsible library author and ship 
 
 The [dark days of JavaScript dependency management](https://medium.com/@trek/last-week-i-had-a-small-meltdown-on-twitter-about-npms-future-plans-around-front-end-packaging-b424dd8d367a) are coming to an end, but it won't happen by itself.
 
-If you're writing a package, strongly consider using `pkg.module`. And lobby (politely!) the developers of your favourite libraries to do the same thing. Once we have a critical mass, we can abandon the legacy formats once and for all, and move on to solving more interesting problems.
+If you're writing a package, strongly consider using `pkg.module`. And lobby politely (or better yet, submit a pull request to) the developers of your favourite libraries to do the same thing. Once we have a critical mass, we can abandon the legacy formats once and for all, and move on to solving more interesting problems.
