@@ -45,6 +45,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
+* [force-binding](https://github.com/tehvgg/rollup-plugin-force-binding) - work between multi-entry and node-resolve to prevent duplicated imports inside bundles.
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
 * [import-alias](https://github.com/Hedzer/rollup-plugin-import-alias) - Maps one import path to another. Allows referencing external imports as if they were internal.
