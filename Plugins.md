@@ -47,7 +47,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
-
+* [import-alias](https://github.com/Hedzer/rollup-plugin-import-alias) - allows mapping of one import path to another. Allows referencing external imports as if they were internal.
 
 ### Framework plugins
 
