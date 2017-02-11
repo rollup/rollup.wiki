@@ -27,6 +27,7 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
+* [typescript](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
 
 
 
