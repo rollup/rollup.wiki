@@ -50,6 +50,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
 * [import-alias](https://github.com/Hedzer/rollup-plugin-import-alias) - Maps one import path to another. Allows referencing external imports as if they were internal.
+* [async-define](https://github.com/tes/rollup-plugin-async-define) - Wraps an AMD bundle with async-define. The bundle will take care of being executed after its dependencies, even if they are loaded asynchronously.
 
 ### Framework plugins
 
