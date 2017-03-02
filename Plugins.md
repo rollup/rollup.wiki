@@ -75,6 +75,7 @@ Plugins for importing CSS files or templates for templating engines.
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` templates in es6 modules with sourceMap support and runtime auto-import or static HTML strings.
 * [pug-html](https://github.com/tycho01/rollup-plugin-pug-html) - import Pug templates as HTML strings (converts to html at build time, unlike the above)
+* [twig](https://github.com/fm-ph/rollup-plugin-twig) - import pre-compiled Twig.js templates
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
 * [scss](https://github.com/thgh/rollup-plugin-scss) - import and compile multiple .scss, .sass and .css files
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
