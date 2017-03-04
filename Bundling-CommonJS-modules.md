@@ -1,3 +1,0 @@
-coming soon...
-
-In the meantime, you can read up on the topic at [rollup/rollup-plugin-commonjs](https://github.com/rollup/rollup-plugin-commonjs).
