@@ -29,8 +29,6 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [typescript](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
 
-
-
 ### JS module plugins
 
 These plugins control the behaviour of modules: dependencies, imports, exports, and where to look for external modules.
@@ -63,7 +61,6 @@ Plugins for working with some well-known JS frameworks
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue components
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
 
-
 ### CSS & templating plugins
 
 Plugins for importing CSS files or templates for templating engines.
@@ -80,7 +77,6 @@ Plugins for importing CSS files or templates for templating engines.
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
 * [scss](https://github.com/thgh/rollup-plugin-scss) - import and compile multiple .scss, .sass and .css files
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
-
 
 ### External file plugins
 
@@ -130,7 +126,6 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 
-
 ### Workflow plugins
 
 Plugins for controlling the Rollup workflow itself.
@@ -144,12 +139,8 @@ Plugins for controlling the Rollup workflow itself.
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
+* [prerender]()
 * [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
-
-
-
-
-
 
 ## Using plugins
 
@@ -166,7 +157,6 @@ rollup({
 ```
 
 Consult each plugin's documentation for detailed documentation.
-
 
 ## Creating plugins
 
@@ -208,7 +198,6 @@ The `pos` argument is a character index where the warning was raised. If present
 These warnings will be printed by the CLI just like internally-generated warnings (except with the plugin name), or captured by custom `onwarn` handlers.
 
 You can also use `this.error(err[, pos])` in exactly the same way, the difference being that it will abort the bundling process.
-
 
 ### Advanced loaders and transformers
 
