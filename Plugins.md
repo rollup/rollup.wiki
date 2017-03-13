@@ -69,7 +69,7 @@ Plugins for importing CSS files or templates for templating engines.
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
 * [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
-* [posthtml]()
+* [posthtml]() - compile & import posthtml templates as strings
 * [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` templates in es6 modules with sourceMap support and runtime auto-import or static HTML strings.
 * [pug-html](https://github.com/tycho01/rollup-plugin-pug-html) - import Pug templates as HTML strings (converts to html at build time, unlike the above)
@@ -130,7 +130,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 
 Plugins for controlling the Rollup workflow itself.
 
-* [hmr]()
+* [hmr]() - Hot module replacement just like webpack & browserify-hmr
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
@@ -139,7 +139,6 @@ Plugins for controlling the Rollup workflow itself.
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
-* [prerender]()
 * [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
 
 ## Using plugins
