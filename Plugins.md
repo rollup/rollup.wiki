@@ -106,6 +106,7 @@ Plugins for replacing plain text in all kinds of text files.
 Plugins for helping with code quality, and to remove debug/test/assertion code when bundling.
 
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
+* [sass-lint](https://github.com/kopacki/rollup-plugin-sass-lint) - verify imported scss files
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
