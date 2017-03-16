@@ -7,7 +7,7 @@ If you're new to Rollup, here's what you need to know:
 * it does this by embracing [[ES6 modules]]
 * the easiest way to use it is via the [command line](Command Line Interface)...
 * ...but you can also use the [[JavaScript API]]...
-* ...or a plugin for your [build tool](Build tools) of choice
+* ...or a plugin for your [build tool](https://github.com/rollup/rollup/wiki/Build-tools) of choice
 * If you are looking for plugins, you can go here to [view](https://github.com/rollup/rollup/wiki/Plugins)
 
 To get up and running quickly, follow the [[Quickstart Tutorial]].
