@@ -133,7 +133,6 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 Plugins for controlling the Rollup workflow itself.
 
 * [hmr]() - Hot module replacement just like webpack & browserify-hmr
-* [visualizer](https://github.com/btd/rollup-plugin-visualizer) - Visuallize your bundle
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
