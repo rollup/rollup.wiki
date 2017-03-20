@@ -138,7 +138,7 @@ Plugins for controlling the Rollup workflow itself.
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
-* [html-entry](rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
+* [html-entry](https://github.com/leogr/rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
