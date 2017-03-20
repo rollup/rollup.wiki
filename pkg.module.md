@@ -41,6 +41,11 @@ Yes. If you're using things like arrow functions and classes (or more exotic fea
 It's a frequent source of frustration. Be a responsible library author and ship code that actually runs in the environments you support!
 
 
+## What about Michael Jackson script?
+
+Node is [probably going to use the .mjs file extension](https://medium.com/the-node-js-collection/an-update-on-es6-modules-in-node-js-42c958b890c#.3t6c3nmqq) as a way to distinguish between ES2015 modules and CommonJS ones. If and when that happens, it will be easy to generate .mjs files instead if you have an existing `pkg.module` workflow — our advice is to not worry about it yet.
+
+
 ## We need your help!
 
 The [dark days of JavaScript dependency management](https://medium.com/@trek/last-week-i-had-a-small-meltdown-on-twitter-about-npms-future-plans-around-front-end-packaging-b424dd8d367a) are coming to an end, but it won't happen by itself.
