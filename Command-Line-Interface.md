@@ -1,17 +1,3 @@
-The command line interface allows you to do most of the things you'd do with the [[JavaScript API]].
-
-First, install rollup as a global module:
-
-```bash
-npm install -g rollup
-```
-
-(Alternatively, if you're using the `rollup` command in the context of an [npm run script](http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/), you can install it as a devDependency for each project, using `npm i -D rollup`.)
-
-Run `rollup -h` or `rollup --help` to view usage instructions.
-
-## Usage
-
 ```bash
 rollup [options] <entry file>
 ```
@@ -40,7 +26,6 @@ rollup [options] <entry file>
 
 1. When piping to stdout, only inline sourcemaps are permitted
 2. Any IDs included with the `--globals` option are automatically added as `--external` modules
-
 
 ## Examples
 
