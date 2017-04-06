@@ -24,6 +24,7 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [cleanup](https://github.com/aMarCruz/rollup-plugin-cleanup) – remove comments (conditionally), trim trailing spaces, compact empty lines, and normalize line endings to win/mac/unix in .js files.
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
+* [jspicl](https://github.com/AgronKabashi/rollup-plugin-jspicl) - transpile javascript into PICO-8 lua
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
