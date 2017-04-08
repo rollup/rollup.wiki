@@ -61,6 +61,7 @@ Plugins for working with some well-known JS frameworks
 * [jsx](https://github.com/konsumer/rollup-plugin-jsx) - compile React JSX and other JSX-like components
 * [ractive](https://github.com/rollup/rollup-plugin-ractive) – precompile Ractive components
 * [riot](https://github.com/riot/rollup-plugin-riot) - compile Riot.js tag file
+* [svelte](https://github.com/rollup/rollup-plugin-svelte) — compile Svelte components
 * [vue](https://github.com/znck/rollup-plugin-vue) - compile Vue components
 * [vue2](https://github.com/thgh/rollup-plugin-vue2) - compile Vue 2.0 components
 
