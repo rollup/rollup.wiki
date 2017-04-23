@@ -1,1 +1,1 @@
-Emm.. isn't this supposed to contain a quickstart tutorial?
+Read [_Creating your fist bundle_ on rollupjs.org](https://rollupjs.org/#creating-your-first-bundle)
