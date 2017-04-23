@@ -10,6 +10,6 @@ If you're new to Rollup, here's what you need to know:
 * ...or a plugin for your [build tool](https://github.com/rollup/rollup/wiki/Build-tools) of choice
 * ..if you are looking for [plugins](https://github.com/rollup/rollup/wiki/Plugins)
 
-To get up and running quickly, follow the [[Quickstart Tutorial]].
+To get up and running quickly, follow the [Quickstart Tutorial](https://rollupjs.org/#creating-your-first-bundle).
 
 If you're experiencing problems, check the [[Troubleshooting]] page or [raise an issue](https://github.com/rollup/rollup/issues)!
