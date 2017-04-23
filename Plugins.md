@@ -150,6 +150,7 @@ Plugins for controlling the Rollup workflow itself.
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
 * [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
+* [execute](https://github.com/audinue/rollup-plugin-execute) - Execute shell command(s) sequentially when the bundle is generated.
 
 ## Using plugins
 
