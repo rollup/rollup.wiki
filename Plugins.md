@@ -107,7 +107,6 @@ Plugins for replacing plain text in all kinds of text files.
 
 * [ascii](https://github.com/mbostock/rollup-plugin-ascii) – rewrite non-ASCII characters in string literals
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
-* [post-replace](https://github.com/epiloque/rollup-plugin-post-replace) - replace occurrences of a set of strings after bundling
 
 ### Linting & code QA
 
@@ -152,7 +151,6 @@ Plugins for controlling the Rollup workflow itself.
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
 * [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
 * [execute](https://github.com/audinue/rollup-plugin-execute) - Execute shell command(s) sequentially when the bundle is generated.
-* [multidest](https://github.com/audinue/rollup-plugin-multidest) - Enables multiple destination within a single rollup configuration.
 
 ## Using plugins
 
