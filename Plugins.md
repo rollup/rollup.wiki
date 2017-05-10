@@ -222,7 +222,7 @@ Only use this feature if you know what you're doing. Note that only the last AST
 
 - Plugins should have a clear name with `rollup-plugin-` prefix.
 - Include `rollup-plugin` keyword in `package.json`.
-- Plugins should be tested. We recommend [mocha](https://github.com/mochajs/mocha) or [ava](https://github.com/sindresorhus/ava) which support promises out of the box.
+- Plugins should be tested. We recommend [mocha](https://github.com/mochajs/mocha) or [ava](https://github.com/avajs/ava) which support promises out of the box.
 - Use asynchronous methods when it is possible.
 - Document your plugin in English.
 - Make sure your plugin outputs correct source mappings if appropriate.
