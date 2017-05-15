@@ -72,6 +72,7 @@ Plugins for importing CSS files or templates for templating engines.
 
 * [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
+* [ejs](https://github.com/btd/rollup-plugin-ejs) - compile .ejs templates
 * [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
 * [posthtml](https://github.com/tunnckoCore/rollup-plugin-posthtml) - compile posthtml
