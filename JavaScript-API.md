@@ -215,7 +215,7 @@ Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sour
 
 `String` The format of the generated bundle. One of the following:
 
-* `amd` – Asychronous Module Definition, used with module loaders like RequireJS
+* `amd` – Asynchronous Module Definition, used with module loaders like RequireJS
 * `cjs` – CommonJS, suitable for Node and Browserify/Webpack
 * `es` (default) – Keep the bundle as an ES module file
 * `iife` – A self-executing function, suitable for inclusion as a `<script>` tag. (If you want to create a bundle for your application, you probably want to use this, because it leads to smaller file sizes.)
