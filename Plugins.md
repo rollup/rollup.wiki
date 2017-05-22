@@ -91,7 +91,7 @@ Plugins for importing CSS files or templates for templating engines.
 
 Plugins for importing external files (non-JS, non-CSS) as modules.
 
-* [file-as-blob](https://gitlab.com/IvanSanchez/rollup-plugin-file-as-blob) – import any (binary) file as a `blob:` URL
+* [url](https://github.com/rollup/rollup-plugin-url) – import any (binary) file as a `blob:` URL
 * [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
 * [html](https://github.com/bdadam/rollup-plugin-html) - import html files as strings into code
 * [image](https://github.com/rollup/rollup-plugin-image) – import JPG, PNG, GIF and SVG images
