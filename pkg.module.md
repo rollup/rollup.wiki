@@ -27,7 +27,7 @@ But for ES2015-aware tools like Rollup, using the CommonJS (or Universal Module 
   "name": "my-package",
   "version": "0.1.0",
   "main": "dist/my-package.umd.js",
-  "module": "dist/my-package.es2015.js"
+  "module": "dist/my-package.esm.js"
 }
 ```
 
