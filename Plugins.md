@@ -147,6 +147,7 @@ Plugins for controlling the Rollup workflow itself.
 * [auto-transform](https://github.com/calvinmetcalf/rollup-plugin-auto-transform) – applies Browserify transforms automatically based on a key in the package.json, just like Browserify does
 * [browserify-transform](https://github.com/lautis/rollup-plugin-browserify-transform) – use Browserify transforms as plugins
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
+* [graph](https://github.com/ondras/rollup-plugin-graph) – Generates module dependencies graph, using the DOT language
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
 * [html-entry](https://github.com/leogr/rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
