@@ -182,7 +182,7 @@ Whether or not to apply tree-shaking. It's recommended that you omit this option
 
 ### acorn
 
-Any options that should be passed through to Acorn, such as `reserved: true`.
+Any options that should be passed through to Acorn, such as `allowReserved: true`.
 
 ------------
 
