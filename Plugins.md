@@ -95,6 +95,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 
 * [url](https://github.com/rollup/rollup-plugin-url) – import any (binary) file as a `blob:` URL
 * [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
+* [glsl](https://github.com/vwochnik/rollup-plugin-glsl) - import GLSL shaders as compressed strings into code
 * [html](https://github.com/bdadam/rollup-plugin-html) - import html files as strings into code
 * [image](https://github.com/rollup/rollup-plugin-image) – import JPG, PNG, GIF and SVG images
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
