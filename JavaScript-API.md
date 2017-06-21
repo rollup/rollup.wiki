@@ -34,7 +34,7 @@ rollup.rollup({
     format: 'cjs',
     dest: 'bundle.js'
   });
-});
+}).catch(console.error); // log errors
 ```
 
 
