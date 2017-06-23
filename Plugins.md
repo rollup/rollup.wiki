@@ -151,6 +151,7 @@ Plugins for controlling the Rollup workflow itself.
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [graph](https://github.com/ondras/rollup-plugin-graph) – Generates module dependencies graph, using the DOT language
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
+* [make](https://github.com/btmorex/rollup-plugin-make) - Build dependency files suitable for make
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
 * [html-entry](https://github.com/leogr/rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
