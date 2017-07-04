@@ -1,5 +1,3 @@
-For a good introduction on how to write and use ES6 modules, see [jsmodules.io](http://jsmodules.io/).
-
 ## Why use modules at all?
 
 The benefits of module systems are many:
