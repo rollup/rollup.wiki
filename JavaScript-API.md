@@ -16,15 +16,15 @@ rollup.rollup({
   // This is entirely optional!
   cache: cache
 }).then( function ( bundle ) {
-  // Generate bundle + sourcemap
-  var result = bundle.generate({
-    // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
-    format: 'cjs'
-  });
-
   // Cache our bundle for later use (optional)
   cache = bundle;
 
+  // Generate code string + sourcemap object
+  return bundle.generate({
+    // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
+    format: 'cjs'
+  });
+}).then( function ( result ) {
   fs.writeFileSync( 'bundle.js', result.code );
 
   // Alternatively, let Rollup do it for you
