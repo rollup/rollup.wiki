@@ -19,21 +19,22 @@ rollup.rollup({
   // Cache our bundle for later use (optional)
   cache = bundle;
 
-  // Generate code string + sourcemap object
+  // A Promise that fulfills with { code: string, sourcemap: object }
   return bundle.generate({
     // output format - 'amd', 'cjs', 'es', 'iife', 'umd'
     format: 'cjs'
   });
-}).then( function ( result ) {
-  fs.writeFileSync( 'bundle.js', result.code );
 
   // Alternatively, let Rollup do it for you
   // (this returns a promise). This is much
-  // easier if you're generating a sourcemap
+  // easier if you're generating a sourcemap (why?)
   bundle.write({
     format: 'cjs',
     dest: 'bundle.js'
   });
+}).then( function ( result ) {
+  // (If the first choice was taken above)
+  fs.writeFileSync( 'bundle.js', result.code );
 }).catch(console.error); // log errors
 ```
 
