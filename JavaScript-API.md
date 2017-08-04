@@ -349,6 +349,12 @@ var code = bundle.generate({
 
 ------------
 
+### preferConst
+
+`Boolean` whether or not to use `const` instead of `var` in the generated bundle code
+
+------------
+
 ### sourceMap
 
 Whether to generate a sourcemap. If `true`, the return value from `bundle.generate(...)` will include a `map` property, which is a [sourcemap](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) with two methods:
