@@ -121,3 +121,24 @@ export default {
   ]
 };
 ```
+
+### Multiple Configs
+
+Rollup can also generate multiple bundles from a single config file by `export`-ing an array of `rollup` config objects. This functionality works when using `--watch` as well.
+
+```js
+import buble from 'rollup-plugin-buble';
+
+export default [{
+  entry: 'src/one.js',
+  plugins: [ buble() ],
+  dest: 'dist/one.cjs.js',
+  format: 'cjs'
+}, {
+  entry: 'src/two.js',
+  plugins: [ buble() ],
+  dest: 'dist/two.es.js',
+  format: 'es'
+};
+```
+
