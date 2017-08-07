@@ -140,6 +140,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [rebase](https://github.com/sebastian-software/rollup-plugin-rebase) - copies and adjusts asset references to new relative location in destination folder
 * [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
+* [prettyuglify](https://github.com/lwiseman/rollup-plugin-prettyuglify) - minify generated bundle into the shape of an SVG's paths
 * [google-closure-compiler](https://github.com/camelaissani/rollup-plugin-closure-compiler-js) - removes dead code and rewrites and minimizes what's left
 
 ### Workflow plugins
