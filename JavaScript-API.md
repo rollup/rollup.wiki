@@ -208,7 +208,7 @@ Adds support for very old environments like IE8, at the cost of some extra code.
 
 ## bundle.generate( options )
 
-Returns a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
+Returns a Promise that resolves to a `{ code, map }` object, where `map` is a sourcemap, assuming the `sourceMap: true` option is set. The following `options` are supported (none are required, but `format` is highly recommended):
 
 ------------
 
