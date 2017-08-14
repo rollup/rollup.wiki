@@ -143,6 +143,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify generated bundle
 * [prettyuglify](https://github.com/lwiseman/rollup-plugin-prettyuglify) - minify generated bundle into the shape of an SVG's paths
 * [google-closure-compiler](https://github.com/camelaissani/rollup-plugin-closure-compiler-js) - removes dead code and rewrites and minimizes what's left
+* [browsersync](https://github.com/4lejandrito/rollup-plugin-browsersync) – serves your bundle via [Browsersync](https://browsersync.io/)
 
 ### Workflow plugins
 
