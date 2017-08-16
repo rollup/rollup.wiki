@@ -73,6 +73,7 @@ Plugins for working with some well-known JS frameworks
 Plugins for importing CSS files or templates for templating engines.
 
 * [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
+* [css-porter](https://github.com/RJHwang/rollup-plugin-css-porter) - combine css import to a standalone css file
 * [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
 * [ejs](https://github.com/trofima/rollup-plugin-ejs) - compile .ejs/.html templates, also load styles from ```<link>```'ed css files and put them into ```<style>``` tags (usable for web components polyfilling).
 * [eft](https://github.com/ClassicOldSong/rollup-plugin-eft) - import and compile .eft/.ef templates with [ef.js](https://github.com/ClassicOldSong/ef.js) automatically imported, with which you can use use your components directly in your project
