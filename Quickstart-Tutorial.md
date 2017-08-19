@@ -1,1 +1,0 @@
-Read [_Creating your first bundle_ on rollupjs.org](https://rollupjs.org/#creating-your-first-bundle)
