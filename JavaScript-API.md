@@ -1,3 +1,7 @@
+Documentation for the [Rollup JavaScript API](https://rollupjs.org/#javascript-api) can be found on [rollupjs.org](https://rollupjs.org/).
+
+---
+
 Rollup exports an object with a single method, `rollup`:
 
 ```js
