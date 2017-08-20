@@ -1,1 +1,1 @@
-[Basic](https://rollupjs.org/#command-line-interface) and [extended](https://rollupjs.org/#big-list-of-options) documentation for Rollup's command line interface can be found on [rollupjs.org](https://rollupjs.org/).
+Moved to [rollupjs.org/#command-line-reference](https://rollupjs.org/#command-line-reference).
