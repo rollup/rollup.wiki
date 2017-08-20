@@ -1,1 +1,1 @@
-Moved to [rollupjs.org/#command-line-reference](https://rollupjs.org/#command-line-reference).
+Moved to [rollupjs.org/#command-line-reference](https://rollupjs.org/#command-line-reference)
