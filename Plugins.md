@@ -108,6 +108,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
+* [vue-inline-svg](https://github.com/e-e-e/rollup-plugin-vue-inline-svg) - import SVG files as Vue components
 
 ### Text replacement
 
