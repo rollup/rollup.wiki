@@ -55,6 +55,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [async-define](https://github.com/tes/rollup-plugin-async-define) - Wraps an AMD bundle with async-define. The bundle will take care of being executed after its dependencies, even if they are loaded asynchronously.
 * [paths](https://github.com/chjtx/rollup-plugin-paths) - Let you use the same variables at different directory.
 * [virtual](https://github.com/rollup/rollup-plugin-virtual) - load modules from memory
+* [virtual-alias](https://github.com/shanewholloway/rollup-plugin-virtual-alias) - alias dependencies using virtual modules.
 
 ### Framework plugins
 
