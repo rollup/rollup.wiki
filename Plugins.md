@@ -92,6 +92,7 @@ Plugins for importing CSS files or templates for templating engines.
 * [collect-sass](https://github.com/nathancahill/rollup-plugin-collect-sass) - import and collect sass files, then compile in a single context
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
 * [dustjs](https://github.com/chrisdothtml/rollup-plugin-dustjs) - import dustjs templates as modules
+* [embed-css](https://github.com/kei-ito/rollup-plugin-embed-css) - import .css as a list of classnames and append styling to outputs
 
 ### External file plugins
 
