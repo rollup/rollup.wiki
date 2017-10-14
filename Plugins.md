@@ -151,6 +151,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [google-closure-compiler](https://github.com/camelaissani/rollup-plugin-closure-compiler-js) - removes dead code and rewrites and minimizes what's left
 * [browsersync](https://github.com/4lejandrito/rollup-plugin-browsersync) – serves your bundle via [Browsersync](https://browsersync.io/)
 * [bundleutils](https://github.com/pschroen/rollup-plugin-bundleutils) - a set of functions commonly used after tree shaking, timestamp, singletons, unexport, babel and uglify
+* [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
 
 ### Workflow plugins
 
