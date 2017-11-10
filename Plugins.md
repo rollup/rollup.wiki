@@ -26,6 +26,7 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
 * [jspicl](https://github.com/AgronKabashi/rollup-plugin-jspicl) - transpile javascript into PICO-8 lua
+* [markdown](https://github.com/vijithassar/rollup-plugin-markdown) - import code from fenced code blocks in Markdown documents for lightweight [literate programming](https://en.wikipedia.org/wiki/Literate_programming)
 * [nodent](https://github.com/oligot/rollup-plugin-nodent) - transpile ES2017 async/await with nodent
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [purs](https://github.com/Pauan/rollup-plugin-purs) - bundle PureScript modules
