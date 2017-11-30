@@ -34,6 +34,7 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [typescript](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
 * [bucklescript](https://github.com/shrynx/rollup-plugin-bucklescript) - compile Reason or OCaml code via bucklescript
+* [strip-code](https://github.com/se-panfilov/rollup-plugin-strip-code) - remove parts of code based on regular expressions.
 ### JS module plugins
 
 These plugins control the behaviour of modules: dependencies, imports, exports, and where to look for external modules.
