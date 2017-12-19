@@ -283,4 +283,13 @@ return {
 };
 ```
 
+If the transformation does not move code, you can preserve existing sourcemaps by returning `null`:
+
+```js
+return {
+  code: transformedCode,
+  map: null
+};
+```
+
 If you create a plugin that you think would be useful to others, please publish it to npm and add it to this page!
