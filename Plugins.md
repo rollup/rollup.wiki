@@ -116,7 +116,6 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 * [vue-inline-svg](https://github.com/e-e-e/rollup-plugin-vue-inline-svg) - import SVG files as Vue components
 * [wasm](https://github.com/jamen/rollup-plugin-wasm) — use WebAssembly in Rollup bundles
-* [webassembly](https://github.com/ColinEberhardt/rollup-plugin-webassembly) - inlines (base64 encoded) and imports WebAssembly modules.
 
 ### Text replacement
 
