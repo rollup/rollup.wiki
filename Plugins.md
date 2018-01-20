@@ -129,6 +129,7 @@ Plugins for replacing plain text in all kinds of text files.
 Plugins for helping with code quality, and to remove debug/test/assertion code when bundling.
 
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
+* [eslint-bundle](https://github.com/nikolay-borzov/rollup-plugin-eslint-bundle) - verify (and fix) bundled code with ESLint.
 * [stylint](https://github.com/sandark7/rollup-plugin-stylint) - verify entry stylus files
 * [sass-lint](https://github.com/kopacki/rollup-plugin-sass-lint) - verify imported scss files
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
@@ -157,6 +158,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [bundleutils](https://github.com/pschroen/rollup-plugin-bundleutils) - a set of functions commonly used after tree shaking, timestamp, singletons, unexport, babel and uglify
 * [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
 * [hashbang](https://github.com/egoist/rollup-plugin-hashbang) - preserve hashbang and make output file executable
+* [prettier](https://github.com/mjeanroy/rollup-plugin-prettier) - run prettier on the final bundle
 
 ### Workflow plugins
 
@@ -173,7 +175,7 @@ Plugins for controlling the Rollup workflow itself.
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
-* [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
+* (deprecated) [watch](https://github.com/rollup/rollup-watch) - support the `rollup --watch` command
 * [execute](https://github.com/audinue/rollup-plugin-execute) - Execute shell command(s) sequentially when the bundle is generated.
 
 ## Using plugins
