@@ -159,6 +159,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
 * [hashbang](https://github.com/egoist/rollup-plugin-hashbang) - preserve hashbang and make output file executable
 * [prettier](https://github.com/mjeanroy/rollup-plugin-prettier) - run prettier on the final bundle
+* [generate-package-json](https://github.com/VladShcherbin/rollup-plugin-generate-package-json) - generate `package.json` file with packages from your bundle
 
 ### Workflow plugins
 
