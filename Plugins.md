@@ -21,7 +21,7 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [async](https://github.com/leebyron/rollup-plugin-async) - replaces async functions with generators for use in modern browsers or most versions of node.js
 * [regenerator](https://github.com/noTruth/rollup-plugin-regenerator) - provides transforming generator and async functions with ES5 Promise based functions
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
-* [buble](https://gitlab.com/Rich-Harris/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
+* [buble](https://github.com/rollup/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
 * [cleanup](https://github.com/aMarCruz/rollup-plugin-cleanup) – remove comments (conditionally), trim trailing spaces, compact empty lines, and normalize line endings to win/mac/unix in .js files.
 * [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
