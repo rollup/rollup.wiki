@@ -117,6 +117,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [vue-inline-svg](https://github.com/e-e-e/rollup-plugin-vue-inline-svg) - import SVG files as Vue components
 * [wasm](https://github.com/jamen/rollup-plugin-wasm) — use WebAssembly in Rollup bundles
 * [svg-sprite](https://github.com/VladShcherbin/rollup-plugin-svg-sprite) — import SVG files and extract as external SVG sprite
+* [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
 
 ### Text replacement
 
