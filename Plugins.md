@@ -143,6 +143,7 @@ Plugins for helping with code quality, and to remove debug/test/assertion code w
 
 These plugins control the final output of the bundle, or how Rollup looks like while it's bundling.
 
+* [clear](https://github.com/DongShelton/rollup-plugin-clear) - clear the output directory
 * [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
 * [gzip](https://github.com/kryops/rollup-plugin-gzip) - create a compressed `.gz` artifact for your bundle
 * [hash](https://github.com/phamann/rollup-plugin-hash) – generate output files with unique hashes
