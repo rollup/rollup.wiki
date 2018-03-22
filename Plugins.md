@@ -165,6 +165,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [prettier](https://github.com/mjeanroy/rollup-plugin-prettier) - run prettier on the final bundle
 * [generate-package-json](https://github.com/VladShcherbin/rollup-plugin-generate-package-json) - generate `package.json` file with packages from your bundle
 * [generate-html-template](https://github.com/bengsfort/rollup-plugin-generate-html-template) - Inject the final bundle into an html template in your output directory
+* [copy-assets](https://github.com/bengsfort/rollup-plugin-copy-assets) - Copies specified assets into your output directory
 
 ### Workflow plugins
 
