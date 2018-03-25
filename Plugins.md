@@ -166,6 +166,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [generate-package-json](https://github.com/VladShcherbin/rollup-plugin-generate-package-json) - generate `package.json` file with packages from your bundle
 * [generate-html-template](https://github.com/bengsfort/rollup-plugin-generate-html-template) - generate html file with your bundle included, based on a template
 * [copy-assets](https://github.com/bengsfort/rollup-plugin-copy-assets) - copies specified assets into your output directory
+* [cpy](https://github.com/shrynx/rollup-plugin-cpy) - easily copy files and folders
 
 ### Workflow plugins
 
