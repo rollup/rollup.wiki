@@ -119,6 +119,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [wasm](https://github.com/jamen/rollup-plugin-wasm) — use WebAssembly in Rollup bundles
 * [svg-sprite](https://github.com/VladShcherbin/rollup-plugin-svg-sprite) — import SVG files and extract as external SVG sprite
 * [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
+* [gltf](https://github.com/bengsfort/rollup-plugin-gltf) - import glTF 3d models as a uri or inlined json object
 
 ### Text replacement
 
