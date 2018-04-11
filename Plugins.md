@@ -48,6 +48,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [legacy](https://github.com/rollup/rollup-plugin-legacy) – add `export` declarations to legacy scripts that declare globals
+* [named-directory](https://github.com/frostney/rollup-plugin-named-directory) - Provides shortcuts for colocated modules in directories
 * [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
