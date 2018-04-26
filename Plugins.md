@@ -61,6 +61,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [paths](https://github.com/chjtx/rollup-plugin-paths) - Let you use the same variables at different directory.
 * [virtual](https://github.com/rollup/rollup-plugin-virtual) - load modules from memory
 * [virtual-alias](https://github.com/shanewholloway/rollup-plugin-virtual-alias) - alias dependencies using virtual modules.
+* [glob-import](https://github.com/kei-ito/rollup-plugin-glob-import) - Enables `import X from './foo/*.js'`
 
 ### Framework plugins
 
