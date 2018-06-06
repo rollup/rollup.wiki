@@ -251,6 +251,19 @@ From within all hooks, you can access a number of utility functions via `this`:
 * `this.setAssetSource( assetId, source )` - Set the deferred source of an asset.
 * `this.getAssetFileName( assetId )` - Get the file name of an asset, according to the `assetFileNames` output option pattern.
 
+Asset emission is only supported for `--experimentalCodeSplitting` workflows.
+
+To reference an asset URL reference from within JS code, use the `import.meta.ROLLUP_ASSET_URL_[assetId]` replacement. For example:
+
+```js
+load (id) {
+  const assetId = this.emitAsset('style.css', fs.readFileSync(path.resolve(assets, 'style.css')));
+  return `export default import.meta.ROLLUP_ASSET_URL_${assetId}`;
+}
+```
+
+represents emitting a CSS file for a module that then exports a URL that is constructed to correctly point to the emitted file from the target runtime environment.
+
 ### Advanced loaders and transformers
 
 The `load` hook can optionally return a `{ code, ast }` object. The `ast` must be a standard ESTree AST with `start` and `end` properties for each node.
