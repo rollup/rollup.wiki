@@ -217,10 +217,9 @@ Your plugin package should export a function that returns an object with one or 
 * `buildEnd`- a `( error ) => void` function that is called when rollup has finished bundling, but before `generate` or `write` is called; you can also return a Promise. If an error occurred during the build, it is passed on to this hook.
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies); you can also return a Promise. Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning `false` signals that `importee` should be treated as an external module and not included in the bundle.
 * `load` – a custom `id => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
-* `resolveDynamicImport` – similar to `resolveId` except that for this hook, `importee` can also be an AST node in case a dynamic import cannot be resolved.
 * `transform` – a `( source, id ) => code | { code, map }` module transformer function; you can also return a Promise.
 * `transformChunk` (formerly `transformBundle`) – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function called for each Rollup output chunk file; you can also return a Promise. If you return `null`, no transformations will be applied.
-* `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
+* `generateBundle` (formerly `onwrite` and `ongenerate`) - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
 
 
 * `intro` – an intro text or a function for generating intro text; you can also return a Promise.
