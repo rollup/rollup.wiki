@@ -230,7 +230,7 @@ More properties may be supported in future, as and when they prove necessary.
 
 ### Plugin context
 
-Inside all hooks, you can access a number of utility functions via `this`:
+From within all hooks, you can access a number of utility functions via `this`:
 * `this.warn( warning [, position] )` - The `warning` argument can be a string or a warning object with (at minimum) a `message` property:
   ```js
   // these are equivalent
