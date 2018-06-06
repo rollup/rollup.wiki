@@ -212,41 +212,43 @@ Consult each plugin's documentation for detailed documentation.
 Your plugin package should export a function that returns an object with one or more of the following properties:
 
 * `name` – the name of the plugin, for use in error messages and warnings
-* `options` – a function that replaces or manipulates the options object passed to `rollup.rollup`
-* `load` – a custom `id => code` loader. Returning `null` or `undefined` defers to other `load` functions (and eventually the default behavior of loading from the file system).
-* `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies). Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning `false` signals that `importee` should be treated as an external module and not included in the bundle.
-* `transform` – a `source, id => code` or `source, id => { code, map }` module transformer function
-* `transformBundle` – a `( source, { format } ) => code` or `( source, { format } ) => { code, map }` bundle transformer function
-* `ongenerate` - Function hook called when `bundle.generate()` is being executed. Receives `.generate()` options along with the underlying `Bundle` object.
-* `onwrite` - Function hook called when `bundle.write()` is being executed, after the file has been written to disk. Receives `.write()` options along with the underlying `Bundle` object.
-* `intro` – a function for generating intro text
-* `outro` – a function for generating outro text
-* `banner` – a string, or a function that returns a string
-* `footer` – a string, or a function that returns a string
+* `options` – a `( inputOptions ) => options` function that replaces or manipulates the options object passed to `rollup.rollup`. Returning `null` does not replace anything.
+* `load` – a custom `id => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
+* `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies); you can also return a Promise. Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning `false` signals that `importee` should be treated as an external module and not included in the bundle.
+* `resolveDynamicImport` – similar to `resolveId` except that for this hook, `importee` can also be an AST node in case a dynamic import cannot be resolved.
+* `transform` – a `( source, id ) => code | { code, map }` module transformer function; you can also return a Promise.
+* `transformChunk` – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function; you can also return a Promise. If you return `null`, no transformations will be applied.
+* `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise.
+* `buildStart`- a `( inputOptions ) => void` function that is called before rollup starts bundling; you can also return a Promise.
+* `buildEnd`- a `( error ) => void` function that is called when rollup has finished bundling; you can also return a Promise. If an error occurred, it is passed on to this hook.
+* `intro` – an intro text or a function for generating intro text; you can also return a Promise.
+* `outro` – an intro text or a function for generating outro text; you can also return a Promise.
+* `banner` – a string, or a function that returns a string; you can also return a Promise.
+* `footer` – a string, or a function that returns a string; you can also return a Promise.
 
 More properties may be supported in future, as and when they prove necessary.
 
-### Warnings and errors
+### Plugin context
 
-Inside a `transform` function, you can use `this.warn(warning[, pos])` to provide feedback in a standard form.
+Inside all hooks, you can access a number of utility functions via `this`:
+* `this.warn( warning [, position] )` - The `warning` argument can be a string or a warning object with (at minimum) a `message` property:
+  ```js
+  // these are equivalent
+  this.warn( 'hmm...' );
+  this.warn({ message: 'hmm...' });
+  ```
+  Use the second form if you need to add additional properties to your warning object. Rollup will augment the warning object with `plugin` (the plugin name), `code` (`PLUGIN_WARNING`) and `id` (the file being transformed) properties.
 
-The `warning` argument can be a string or a warning object with (at minimum) a `message` property:
+  The `pos` argument is a character index where the warning was raised. If present, Rollup will augment the warning object with `pos`, `loc` (a standard `{ file, line, column }` object) and `frame` (a snippet of code showing the error).
 
-```js
-// these are equivalent
-this.warn( 'hmm...' );
-this.warn({ message: 'hmm...' });
-```
-
-Use the second form if you need to add additional properties to your warning object.
-
-Rollup will augment the warning object with `plugin` (the plugin name), `code` (`PLUGIN_WARNING`) and `id` (the file being transformed) properties.
-
-The `pos` argument is a character index where the warning was raised. If present, Rollup will augment the warning object with `pos`, `loc` (a standard `{ file, line, column }` object) and `frame` (a snippet of code showing the error).
-
-These warnings will be printed by the CLI just like internally-generated warnings (except with the plugin name), or captured by custom `onwarn` handlers.
-
-You can also use `this.error(err[, pos])` in exactly the same way, the difference being that it will abort the bundling process.
+  These warnings will be printed by the CLI just like internally-generated warnings (except with the plugin name), or captured by custom `onwarn` handlers.
+* `this.error( error [, position] )` - Equivalent to `this.warn` except that it will also abort the bundling process
+* `this.resolveId(importee, importer)` - Resolve imports to module ids (i.e. file names). Uses the same hooks as Rollup itself.
+* `this.isExternal( id, parentId, isResolved )` - Determine if a module is external.
+* `this.parse( code, acornOptions )` - Use Rollup's internal acorn instance to parse code to an AST
+* `this.emitAsset( assetName, source )` - Emit a file. You can omit the source if you provide it later via `this.setAssetSource()`. Returns an internal asset id to reference this asset later.
+* `this.setAssetSource( assetId, source )` - Add a source to an asset that does not yet have a source.
+* `this.getAssetFileName( assetId )` - Get the file name of an asset.
 
 ### Advanced loaders and transformers
 
