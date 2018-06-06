@@ -213,14 +213,16 @@ Your plugin package should export a function that returns an object with one or 
 
 * `name` – the name of the plugin, for use in error messages and warnings
 * `options` – a `( inputOptions ) => options` function that replaces or manipulates the options object passed to `rollup.rollup`. Returning `null` does not replace anything.
-* `load` – a custom `id => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
+* `buildStart`- a `( inputOptions ) => void` function that is called on each `rollup.rollup` build; you can also return a Promise.
+* `buildEnd`- a `( error ) => void` function that is called when rollup has finished bundling, but before `generate` or `write` is called; you can also return a Promise. If an error occurred during the build, it is passed on to this hook.
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies); you can also return a Promise. Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning `false` signals that `importee` should be treated as an external module and not included in the bundle.
+* `load` – a custom `id => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `resolveDynamicImport` – similar to `resolveId` except that for this hook, `importee` can also be an AST node in case a dynamic import cannot be resolved.
 * `transform` – a `( source, id ) => code | { code, map }` module transformer function; you can also return a Promise.
-* `transformChunk` – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function; you can also return a Promise. If you return `null`, no transformations will be applied.
-* `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise.
-* `buildStart`- a `( inputOptions ) => void` function that is called before rollup starts bundling; you can also return a Promise.
-* `buildEnd`- a `( error ) => void` function that is called when rollup has finished bundling; you can also return a Promise. If an error occurred, it is passed on to this hook.
+* `transformChunk` (formerly `transformBundle`) – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function called for each Rollup output chunk file; you can also return a Promise. If you return `null`, no transformations will be applied.
+* `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
+
+
 * `intro` – an intro text or a function for generating intro text; you can also return a Promise.
 * `outro` – an intro text or a function for generating outro text; you can also return a Promise.
 * `banner` – a string, or a function that returns a string; you can also return a Promise.
@@ -244,11 +246,11 @@ From within all hooks, you can access a number of utility functions via `this`:
   These warnings will be printed by the CLI just like internally-generated warnings (except with the plugin name), or captured by custom `onwarn` handlers.
 * `this.error( error [, position] )` - Equivalent to `this.warn` except that it will also abort the bundling process
 * `this.resolveId(importee, importer)` - Resolve imports to module ids (i.e. file names). Uses the same hooks as Rollup itself.
-* `this.isExternal( id, parentId, isResolved )` - Determine if a module is external.
+* `this.isExternal( id, parentId, isResolved )` - Determine if a given module ID is external.
 * `this.parse( code, acornOptions )` - Use Rollup's internal acorn instance to parse code to an AST
-* `this.emitAsset( assetName, source )` - Emit a file. You can omit the source if you provide it later via `this.setAssetSource()`. Returns an internal asset id to reference this asset later.
-* `this.setAssetSource( assetId, source )` - Add a source to an asset that does not yet have a source.
-* `this.getAssetFileName( assetId )` - Get the file name of an asset.
+* `this.emitAsset( assetName, source )` - Emits a custom file to include in the output, returning its `assetId`. You can defer setting the source if you provide it later via `this.setAssetSource(assetId)`.
+* `this.setAssetSource( assetId, source )` - Set the deferred source of an asset.
+* `this.getAssetFileName( assetId )` - Get the file name of an asset, according to the `assetFileNames` output option pattern.
 
 ### Advanced loaders and transformers
 
