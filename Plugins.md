@@ -247,11 +247,9 @@ From within all hooks, you can access a number of utility functions via `this`:
 * `this.resolveId(importee, importer)` - Resolve imports to module ids (i.e. file names). Uses the same hooks as Rollup itself.
 * `this.isExternal( id, parentId, isResolved )` - Determine if a given module ID is external.
 * `this.parse( code, acornOptions )` - Use Rollup's internal acorn instance to parse code to an AST
-* `this.emitAsset( assetName, source )` - Emits a custom file to include in the output, returning its `assetId`. You can defer setting the source if you provide it later via `this.setAssetSource(assetId)`.
+* `this.emitAsset( assetName, source )` - Emits a custom file to include in the output, returning its `assetId`. You can defer setting the source if you provide it later via `this.setAssetSource(assetId)`. A string or Buffer source must be set for each asset through either method or an error will be thrown on generate completion.
 * `this.setAssetSource( assetId, source )` - Set the deferred source of an asset.
 * `this.getAssetFileName( assetId )` - Get the file name of an asset, according to the `assetFileNames` output option pattern.
-
-Asset emission is only supported for `--experimentalCodeSplitting` workflows.
 
 To reference an asset URL reference from within JS code, use the `import.meta.ROLLUP_ASSET_URL_[assetId]` replacement. For example:
 
