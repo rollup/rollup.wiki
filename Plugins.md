@@ -141,6 +141,7 @@ Plugins for helping with code quality, and to remove debug/test/assertion code w
 * [stylint](https://github.com/sandark7/rollup-plugin-stylint) - verify entry stylus files
 * [sass-lint](https://github.com/kopacki/rollup-plugin-sass-lint) - verify imported scss files
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
+* [flow-entry](https://github.com/swansontec/rollup-plugin-flow-entry) - make your library's Flow types available to users
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
 * [unassert](https://gitlab.com/IvanSanchez/rollup-plugin-unassert) - remove assertion calls via [Unassert](https://github.com/unassert-js/unassert)
