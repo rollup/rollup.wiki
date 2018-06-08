@@ -145,7 +145,7 @@ Plugins for helping with code quality, and to remove debug/test/assertion code w
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
 * [unassert](https://gitlab.com/IvanSanchez/rollup-plugin-unassert) - remove assertion calls via [Unassert](https://github.com/unassert-js/unassert)
-* [analyzer](https://github.com/doesdev/rollup-plugin-analyzer) - See what's bloating your bundle, how treeshaking has treated you, and other great stuff
+* [analyzer](https://github.com/doesdev/rollup-plugin-analyzer) - see what's bloating your bundle, treeshaking stats, and other metrics
 
 ### Output & prettifying
 
