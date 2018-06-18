@@ -124,7 +124,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
 * [gltf](https://github.com/bengsfort/rollup-plugin-gltf) - import glTF 3d models as a uri or inlined json object
 * [shader](https://github.com/hujiulong/rollup-plugin-shader) - import GLSL shaders as strings
-* [svg-to-symbol](https://github.com/fjc0k/rollup-plugin-svg-to-symbol) - import SVG files as symobl strings
+* [svg-to-symbol](https://github.com/fjc0k/rollup-plugin-svg-to-symbol) - import SVG files as symbol strings
 
 ### Text replacement
 
