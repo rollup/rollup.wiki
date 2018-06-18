@@ -45,6 +45,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [ignore](https://github.com/alexlur/rollup-plugin-ignore) - ignore modules by replacing them with an empty object
+* [ts-paths](https://github.com/bitshiftza/rollup-plugin-ts-paths) – use tsconfig aliases in rollup
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [legacy](https://github.com/rollup/rollup-plugin-legacy) – add `export` declarations to legacy scripts that declare globals
