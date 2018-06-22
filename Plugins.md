@@ -30,7 +30,6 @@ These plugins affect your Javascript code, cleaning it, ensuring legacy compatib
 * [nodent](https://github.com/oligot/rollup-plugin-nodent) - transpile ES2017 async/await with nodent
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [purs](https://github.com/Pauan/rollup-plugin-purs) - bundle PureScript modules
-* [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 * [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
 * [typescript](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
 * [bucklescript](https://github.com/shrynx/rollup-plugin-bucklescript) - compile Reason or OCaml code via bucklescript
@@ -132,6 +131,7 @@ Plugins for replacing plain text in all kinds of text files.
 
 * [ascii](https://github.com/mbostock/rollup-plugin-ascii) – rewrite non-ASCII characters in string literals
 * [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
+* [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
 
 ### Linting & code QA
 
