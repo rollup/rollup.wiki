@@ -43,6 +43,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [amd](https://github.com/piuccio/rollup-plugin-amd) - convert AMD modules to ES6
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [cjs-es](https://github.com/eight04/rollup-plugin-cjs-es) - like commonjs but without proxy modules and reassignment tracking
 * [ignore](https://github.com/alexlur/rollup-plugin-ignore) - ignore modules by replacing them with an empty object
 * [ts-paths](https://github.com/bitshiftza/rollup-plugin-ts-paths) – resolve modules from tsconfig paths in Rollup
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
