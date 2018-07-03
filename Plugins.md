@@ -19,50 +19,51 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 These plugins affect your Javascript code, cleaning it, ensuring legacy compatibility, or converting from other language to Javascript.
 
 * [async](https://github.com/leebyron/rollup-plugin-async) - replaces async functions with generators for use in modern browsers or most versions of node.js
-* [regenerator](https://github.com/noTruth/rollup-plugin-regenerator) - provides transforming generator and async functions with ES5 Promise based functions
 * [babel](https://github.com/rollup/rollup-plugin-babel) – transpile code with Babel
 * [buble](https://github.com/rollup/rollup-plugin-buble) – transpile code with Bublé (like Babel but much faster)
+* [bucklescript](https://github.com/shrynx/rollup-plugin-bucklescript) - compile Reason or OCaml code via bucklescript
 * [cleanup](https://github.com/aMarCruz/rollup-plugin-cleanup) – remove comments (conditionally), trim trailing spaces, compact empty lines, and normalize line endings to win/mac/unix in .js files.
-* [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
 * [coffee-react](https://github.com/N1kto/rollup-plugin-coffee-react) - convert `.cjsx` and `.coffee` to JS
+* [coffee-script](https://github.com/lautis/rollup-plugin-coffee-script) – convert CoffeeScript to JS
+* [elm](https://github.com/ulisses-alves/rollup-plugin-elm) - compile Elm to JS
 * [jspicl](https://github.com/AgronKabashi/rollup-plugin-jspicl) - transpile javascript into PICO-8 lua
 * [markdown](https://github.com/vijithassar/rollup-plugin-markdown) - import code from fenced code blocks in Markdown documents for lightweight [literate programming](https://en.wikipedia.org/wiki/Literate_programming)
 * [nodent](https://github.com/oligot/rollup-plugin-nodent) - transpile ES2017 async/await with nodent
 * [pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) - import PEG.js grammars as parsers
 * [purs](https://github.com/Pauan/rollup-plugin-purs) - bundle PureScript modules
-* [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
-* [typescript](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
-* [bucklescript](https://github.com/shrynx/rollup-plugin-bucklescript) - compile Reason or OCaml code via bucklescript
+* [regenerator](https://github.com/noTruth/rollup-plugin-regenerator) - provides transforming generator and async functions with ES5 Promise based functions
 * [strip-code](https://github.com/se-panfilov/rollup-plugin-strip-code) - remove parts of code based on regular expressions.
-* [elm](https://github.com/ulisses-alves/rollup-plugin-elm) - compile Elm to JS
+* [typescript](https://github.com/rollup/rollup-plugin-typescript) - compile TypeScript just like JavaScript
+* [typescript2](https://github.com/ezolenko/rollup-plugin-typescript2) - compile TypeScript (2.0+) and have it not swallow errors
+
 ### JS module plugins
 
 These plugins control the behaviour of modules: dependencies, imports, exports, and where to look for external modules.
 
 * [alias](https://github.com/frostney/rollup-plugin-alias) - define aliases when bundling packages
 * [amd](https://github.com/piuccio/rollup-plugin-amd) - convert AMD modules to ES6
+* [async-define](https://github.com/tes/rollup-plugin-async-define) - Wraps an AMD bundle with async-define. The bundle will take care of being executed after its dependencies, even if they are loaded asynchronously.
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
-* [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
 * [cjs-es](https://github.com/eight04/rollup-plugin-cjs-es) - like commonjs but without proxy modules and reassignment tracking
+* [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [force-binding](https://github.com/tehvgg/rollup-plugin-force-binding) - work between multi-entry and node-resolve to prevent duplicated imports inside bundles.
+* [glob-import](https://github.com/kei-ito/rollup-plugin-glob-import) - Enables `import X from './foo/*.js'`
 * [ignore](https://github.com/alexlur/rollup-plugin-ignore) - ignore modules by replacing them with an empty object
-* [ts-paths](https://github.com/bitshiftza/rollup-plugin-ts-paths) – resolve modules from tsconfig paths in Rollup
+* [import-alias](https://github.com/Hedzer/rollup-plugin-import-alias) - Maps one import path to another. Allows referencing external imports as if they were internal.
 * [includepaths](https://github.com/dot-build/rollup-plugin-includepaths) – provide base paths to resolve imports from
 * [inject](https://github.com/rollup/rollup-plugin-inject) – detect dependencies and inject them
 * [legacy](https://github.com/rollup/rollup-plugin-legacy) – add `export` declarations to legacy scripts that declare globals
 * [named-directory](https://github.com/frostney/rollup-plugin-named-directory) - Provides shortcuts for colocated modules in directories
-* [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-builtins](https://github.com/calvinmetcalf/rollup-plugin-node-builtins) - Allow to use Node.JS built-in packages with rollup
+* [node-globals](https://github.com/calvinmetcalf/rollup-plugin-node-globals) - injects the same node globals browserify does (i.e process, Buffer, etc)
 * [node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) – use the Node.js module resolution algorithm (e.g. modules from `node_modules`, installed with npm)
 * [node-resolve-angular](https://github.com/OasisDigital/rollup-plugin-node-resolve-angular) - Node module resolution with support for the "es2015" custom package field used by Angular 4+ to indicate ES2015-code-in-ES2015-modules.
-* [force-binding](https://github.com/tehvgg/rollup-plugin-force-binding) - work between multi-entry and node-resolve to prevent duplicated imports inside bundles.
+* [paths](https://github.com/chjtx/rollup-plugin-paths) - Let you use the same variables at different directory.
 * [root-import](https://github.com/mixmaxhq/rollup-plugin-root-import) - import modules by absolute path relative to entry
 * [stub](https://github.com/eventualbuddha/rollup-plugin-stub) - stub module.exports at runtime
-* [import-alias](https://github.com/Hedzer/rollup-plugin-import-alias) - Maps one import path to another. Allows referencing external imports as if they were internal.
-* [async-define](https://github.com/tes/rollup-plugin-async-define) - Wraps an AMD bundle with async-define. The bundle will take care of being executed after its dependencies, even if they are loaded asynchronously.
-* [paths](https://github.com/chjtx/rollup-plugin-paths) - Let you use the same variables at different directory.
+* [ts-paths](https://github.com/bitshiftza/rollup-plugin-ts-paths) – resolve modules from tsconfig paths in Rollup
 * [virtual](https://github.com/rollup/rollup-plugin-virtual) - load modules from memory
 * [virtual-alias](https://github.com/shanewholloway/rollup-plugin-virtual-alias) - alias dependencies using virtual modules.
-* [glob-import](https://github.com/kei-ito/rollup-plugin-glob-import) - Enables `import X from './foo/*.js'`
 
 ### Framework plugins
 
@@ -80,103 +81,103 @@ Plugins for working with some well-known JS frameworks
 
 Plugins for importing CSS files or templates for templating engines.
 
+* [collect-sass](https://github.com/nathancahill/rollup-plugin-collect-sass) - import and collect sass files, then compile in a single context
 * [css-only](https://github.com/thgh/rollup-plugin-css-only) – output plain and simple CSS
 * [css-porter](https://github.com/RJHwang/rollup-plugin-css-porter) - combine css import to a standalone css file
-* [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
-* [ejs](https://github.com/trofima/rollup-plugin-ejs) - compile .ejs/.html templates, also load styles from ```<link>```'ed css files and put them into ```<style>``` tags (usable for web components polyfilling).
+* [dustjs](https://github.com/chrisdothtml/rollup-plugin-dustjs) - import dustjs templates as modules
 * [eft](https://github.com/ClassicOldSong/rollup-plugin-eft) - import and compile .eft/.ef templates with [ef.js](https://github.com/ClassicOldSong/ef.js) automatically imported, with which you can use your components directly in your project
+* [ejs](https://github.com/trofima/rollup-plugin-ejs) - compile .ejs/.html templates, also load styles from ```<link>```'ed css files and put them into ```<style>``` tags (usable for web components polyfilling)
+* [embed-css](https://github.com/kei-ito/rollup-plugin-embed-css) - import .css as a list of classnames and append styling to outputs
+* [jst](https://github.com/btd/rollup-plugin-jst) - compile _.templates 
 * [less](https://github.com/xiaofuzi/rollup-plugin-less) - import and compile less files
 * [modular-css](https://github.com/tivac/modular-css#rollup) - alternative implementation of CSS Modules w/ rollup support
+* [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
 * [posthtml](https://github.com/tunnckoCore/rollup-plugin-posthtml) - compile posthtml
 * [posthtml-template](https://github.com/Vanilla-IceCream/rollup-plugin-posthtml-template) - compile, import, & render posthtml templates as strings
-* [postcss](https://github.com/egoist/rollup-plugin-postcss) - compile postcss and insert to head
-* [reshape](https://github.com/Vanilla-IceCream/rollup-plugin-reshape) - compile, import, & render reshape templates as strings
 * [pug](https://github.com/aMarCruz/rollup-plugin-pug) - transforms `.pug` templates in es6 modules with sourceMap support and runtime auto-import or static HTML strings.
 * [pug-html](https://github.com/tycho01/rollup-plugin-pug-html) - import Pug templates as HTML strings (converts to html at build time, unlike the above)
-* [twig](https://github.com/fm-ph/rollup-plugin-twig) - import pre-compiled Twig.js templates
+* [reshape](https://github.com/Vanilla-IceCream/rollup-plugin-reshape) - compile, import, & render reshape templates as strings
 * [sass](https://github.com/differui/rollup-plugin-sass) - import and compile sass files
 * [scss](https://github.com/thgh/rollup-plugin-scss) - import and compile multiple .scss, .sass and .css files
-* [collect-sass](https://github.com/nathancahill/rollup-plugin-collect-sass) - import and collect sass files, then compile in a single context
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
-* [dustjs](https://github.com/chrisdothtml/rollup-plugin-dustjs) - import dustjs templates as modules
-* [embed-css](https://github.com/kei-ito/rollup-plugin-embed-css) - import .css as a list of classnames and append styling to outputs
+* [twig](https://github.com/fm-ph/rollup-plugin-twig) - import pre-compiled Twig.js templates
 
 ### External file plugins
 
 Plugins for importing external files (non-JS, non-CSS) as modules.
 
-* [url](https://github.com/rollup/rollup-plugin-url) – import any (binary) file as a `data:` URL or copies the asset to a destination folder
 * [file-as-blob](https://gitlab.com/IvanSanchez/rollup-plugin-file-as-blob) – import any (binary) file as a `blob:` URL
-* [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
+* [git-version](https://gitlab.com/IvanSanchez/rollup-plugin-git-version) - include the git branch and rev when doing `import {version} from 'package.json'`
 * [glsl](https://github.com/vwochnik/rollup-plugin-glsl) - import GLSL shaders as compressed strings into code
 * [glslify](https://github.com/pschroen/rollup-plugin-glslify) - import GLSL strings with [glslify](https://github.com/glslify/glslify) (a node.js-style module system for GLSL)
+* [gltf](https://github.com/bengsfort/rollup-plugin-gltf) - import glTF 3d models as a uri or inlined json object
 * [html](https://github.com/bdadam/rollup-plugin-html) - import html files as strings into code
+* [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
 * [image](https://github.com/rollup/rollup-plugin-image) – import JPG, PNG, GIF and SVG images
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
-* [git-version](https://gitlab.com/IvanSanchez/rollup-plugin-git-version) - include the git branch and rev when doing `import {version} from 'package.json'`
-* [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
 * [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
+* [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
+* [shader](https://github.com/hujiulong/rollup-plugin-shader) - import GLSL shaders as strings
+* [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
-* [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
+* [svg-sprite](https://github.com/VladShcherbin/rollup-plugin-svg-sprite) — import SVG files and extract as external SVG sprite
+* [svg-to-symbol](https://github.com/fjc0k/rollup-plugin-svg-to-symbol) - import SVG files as symbol strings
+* [url](https://github.com/rollup/rollup-plugin-url) – import any (binary) file as a `data:` URL or copies the asset to a destination folder
 * [vue-inline-svg](https://github.com/e-e-e/rollup-plugin-vue-inline-svg) - import SVG files as Vue components
 * [wasm](https://github.com/jamen/rollup-plugin-wasm) — use WebAssembly in Rollup bundles
-* [svg-sprite](https://github.com/VladShcherbin/rollup-plugin-svg-sprite) — import SVG files and extract as external SVG sprite
-* [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
-* [gltf](https://github.com/bengsfort/rollup-plugin-gltf) - import glTF 3d models as a uri or inlined json object
-* [shader](https://github.com/hujiulong/rollup-plugin-shader) - import GLSL shaders as strings
-* [svg-to-symbol](https://github.com/fjc0k/rollup-plugin-svg-to-symbol) - import SVG files as symbol strings
+* [yaml](https://github.com/rollup/rollup-plugin-yaml) – import data from YAML files
 
 ### Text replacement
 
 Plugins for replacing plain text in all kinds of text files.
 
 * [ascii](https://github.com/mbostock/rollup-plugin-ascii) – rewrite non-ASCII characters in string literals
-* [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 * [re](https://github.com/jetiny/rollup-plugin-re) – rollup replace plugin with RegExp supported
+* [replace](https://github.com/rollup/rollup-plugin-replace) – replace occurrences of a set of strings
 
 ### Linting & code QA
 
 Plugins for helping with code quality, and to remove debug/test/assertion code when bundling.
 
+* [analyzer](https://github.com/doesdev/rollup-plugin-analyzer) - see what's bloating your bundle, treeshaking stats, and other metrics
 * [eslint](https://github.com/TrySound/rollup-plugin-eslint) - verify entry and imported scripts
 * [eslint-bundle](https://github.com/nikolay-borzov/rollup-plugin-eslint-bundle) - verify (and fix) bundled code with ESLint.
-* [stylint](https://github.com/sandark7/rollup-plugin-stylint) - verify entry stylus files
-* [sass-lint](https://github.com/kopacki/rollup-plugin-sass-lint) - verify imported scss files
 * [flow](https://github.com/leebyron/rollup-plugin-flow) - remove Flow type annotations
 * [flow-entry](https://github.com/swansontec/rollup-plugin-flow-entry) - make your library's Flow types available to users
 * [istanbul](https://github.com/artberri/rollup-plugin-istanbul) – Instruments code for code coverage with Istanbul
+* [sass-lint](https://github.com/kopacki/rollup-plugin-sass-lint) - verify imported scss files
 * [strip](https://github.com/rollup/rollup-plugin-strip) – remove `debugger` statements and functions like `console.log`
+* [stylint](https://github.com/sandark7/rollup-plugin-stylint) - verify entry stylus files
 * [unassert](https://gitlab.com/IvanSanchez/rollup-plugin-unassert) - remove assertion calls via [Unassert](https://github.com/unassert-js/unassert)
-* [analyzer](https://github.com/doesdev/rollup-plugin-analyzer) - see what's bloating your bundle, treeshaking stats, and other metrics
 
 ### Output & prettifying
 
 These plugins control the final output of the bundle, or how Rollup looks like while it's bundling.
 
-* [clear](https://github.com/DongShelton/rollup-plugin-clear) - clear the output directory
-* [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
-* [gzip](https://github.com/kryops/rollup-plugin-gzip) - create a compressed `.gz` artifact for your bundle
-* [hash](https://github.com/phamann/rollup-plugin-hash) – generate output files with unique hashes
-* [license](https://github.com/mjeanroy/rollup-plugin-license) – add a license banner, including 3rd party licenses
-* [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
-* [espruino](https://github.com/joakim/rollup-plugin-espruino) - send code to [Espruino](http://www.espruino.com) devices
-* [progress](https://github.com/jkuri/rollup-plugin-progress) - show current build progress
-* [rebase](https://github.com/sebastian-software/rollup-plugin-rebase) - copies and adjusts asset references to new relative location in destination folder
-* [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
-* [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify & uglify generated bundle
-* [minify](https://www.npmjs.com/package/rollup-plugin-minify-es) - just minify the bundle (es6 content)
-* [prettyuglify](https://github.com/lwiseman/rollup-plugin-prettyuglify) - minify generated bundle into the shape of an SVG's paths
-* [google-closure-compiler](https://github.com/camelaissani/rollup-plugin-closure-compiler-js) - removes dead code and rewrites and minimizes what's left
 * [browsersync](https://github.com/4lejandrito/rollup-plugin-browsersync) – serves your bundle via [Browsersync](https://browsersync.io/)
 * [bundleutils](https://github.com/pschroen/rollup-plugin-bundleutils) - a set of functions commonly used after tree shaking, timestamp, singletons, unexport, babel and uglify
-* [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
-* [hashbang](https://github.com/egoist/rollup-plugin-hashbang) - preserve hashbang and make output file executable
-* [prettier](https://github.com/mjeanroy/rollup-plugin-prettier) - run prettier on the final bundle
-* [generate-package-json](https://github.com/VladShcherbin/rollup-plugin-generate-package-json) - generate `package.json` file with packages from your bundle
-* [generate-html-template](https://github.com/bengsfort/rollup-plugin-generate-html-template) - generate html file with your bundle included, based on a template
+* [clear](https://github.com/DongShelton/rollup-plugin-clear) - clear the output directory
 * [copy-assets](https://github.com/bengsfort/rollup-plugin-copy-assets) - copies specified assets into your output directory
 * [cpy](https://github.com/shrynx/rollup-plugin-cpy) - easily copy files and folders
 * [delete](https://github.com/vladshcherbin/rollup-plugin-delete) - delete files and folders
+* [espruino](https://github.com/joakim/rollup-plugin-espruino) - send code to [Espruino](http://www.espruino.com) devices
+* [filesize](https://github.com/ritz078/rollup-plugin-filesize) - show file size of the bundle in the cli
+* [generate-html-template](https://github.com/bengsfort/rollup-plugin-generate-html-template) - generate html file with your bundle included, based on a template
+* [generate-package-json](https://github.com/VladShcherbin/rollup-plugin-generate-package-json) - generate `package.json` file with packages from your bundle
+* [google-closure-compiler](https://github.com/camelaissani/rollup-plugin-closure-compiler-js) - removes dead code and rewrites and minimizes what's left
+* [gzip](https://github.com/kryops/rollup-plugin-gzip) - create a compressed `.gz` artifact for your bundle
+* [hash](https://github.com/phamann/rollup-plugin-hash) – generate output files with unique hashes
+* [hashbang](https://github.com/egoist/rollup-plugin-hashbang) - preserve hashbang and make output file executable
+* [license](https://github.com/mjeanroy/rollup-plugin-license) – add a license banner, including 3rd party licenses
+* [livereload](https://github.com/thgh/rollup-plugin-livereload) – refresh the page when your bundle changes
+* [minify](https://www.npmjs.com/package/rollup-plugin-minify-es) - just minify the bundle (es6 content)
+* [prettier](https://github.com/mjeanroy/rollup-plugin-prettier) - run prettier on the final bundle
+* [prettyuglify](https://github.com/lwiseman/rollup-plugin-prettyuglify) - minify generated bundle into the shape of an SVG's paths
+* [progress](https://github.com/jkuri/rollup-plugin-progress) - show current build progress
+* [rebase](https://github.com/sebastian-software/rollup-plugin-rebase) - copies and adjusts asset references to new relative location in destination folder
+* [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
+* [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
+* [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify & uglify generated bundle
 
 ### Workflow plugins
 
@@ -187,11 +188,11 @@ Plugins for controlling the Rollup workflow itself.
 * [conditional](https://github.com/AgronKabashi/rollup-plugin-conditional) – Conditionally execute rollup plugins
 * [execute](https://github.com/audinue/rollup-plugin-execute) - Execute shell command(s) sequentially when the bundle is generated.
 * [graph](https://github.com/ondras/rollup-plugin-graph) – Generates module dependencies graph, using the DOT language
+* [html-entry](https://github.com/leogr/rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
 * [jscc](https://github.com/aMarCruz/rollup-plugin-jscc) – Conditional compilation (and declaration of ES6 imports) for rollup
 * [make](https://github.com/btmorex/rollup-plugin-make) - Build dependency files suitable for make
 * [multi-entry](https://github.com/eventualbuddha/rollup-plugin-multi-entry) – allows multiple 'entry points' instead of just one
 * [notify](https://github.com/MikeKovarik/rollup-plugin-notify) – display rollup errors as system notifications
-* [html-entry](https://github.com/leogr/rollup-plugin-html-entry) – allows to use `<script>`s in HTML files as 'entry points'
 * [sourcemaps](https://github.com/maxdavidson/rollup-plugin-sourcemaps) – load external source maps from sourceMappingURLs
 * [vinyl](https://github.com/operandom/rollup-plugin-vinyl) - import from [Vinyl](https://github.com/gulpjs/vinyl) files
 * [visualizer](https://github.com/btd/rollup-plugin-visualizer) - visualize your bundle and analyze dependencies
