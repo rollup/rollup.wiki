@@ -101,6 +101,7 @@ Plugins for importing CSS files or templates for templating engines.
 * [scss](https://github.com/thgh/rollup-plugin-scss) - import and compile multiple .scss, .sass and .css files
 * [stylus-css-modules](https://github.com/mtojo/rollup-plugin-stylus-css-modules) – compile Stylus and inject CSS modules
 * [twig](https://github.com/fm-ph/rollup-plugin-twig) - import pre-compiled Twig.js templates
+* [sass-variables](https://github.com/gmfun/rollup-plugin-sass-variables) - import scss/sass variables as javascript object
 
 ### External file plugins
 
