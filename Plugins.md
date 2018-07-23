@@ -115,6 +115,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [html](https://github.com/bdadam/rollup-plugin-html) - import html files as strings into code
 * [hypothetical](https://github.com/Permutatrix/rollup-plugin-hypothetical) - import modules from an imaginary filesystem
 * [image](https://github.com/rollup/rollup-plugin-image) – import JPG, PNG, GIF and SVG images
+* [inline-js](https://github.com/eight04/rollup-plugin-inline-js) - import static assets at build-time. Support transformers.
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
