@@ -46,6 +46,7 @@ These plugins control the behaviour of modules: dependencies, imports, exports, 
 * [bower-resolve](https://github.com/mjeanroy/rollup-plugin-bower-resolve) – use the Bower resolution algorithm with Rollup
 * [cjs-es](https://github.com/eight04/rollup-plugin-cjs-es) - like commonjs but without proxy modules and reassignment tracking
 * [commonjs](https://github.com/rollup/rollup-plugin-commonjs) – convert CommonJS modules to ES6
+* [external-globals](https://github.com/eight04/rollup-plugin-external-globals) - replace imported bindings with a global variable.
 * [force-binding](https://github.com/tehvgg/rollup-plugin-force-binding) - work between multi-entry and node-resolve to prevent duplicated imports inside bundles.
 * [glob-import](https://github.com/kei-ito/rollup-plugin-glob-import) - Enables `import X from './foo/*.js'`
 * [ignore](https://github.com/alexlur/rollup-plugin-ignore) - ignore modules by replacing them with an empty object
