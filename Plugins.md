@@ -125,6 +125,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
 * [svg-sprite](https://github.com/VladShcherbin/rollup-plugin-svg-sprite) — import SVG files and extract as external SVG sprite
 * [svg-to-symbol](https://github.com/fjc0k/rollup-plugin-svg-to-symbol) - import SVG files as symbol strings
+* [svgo](https://github.com/porsager/rollup-plugin-svgo) - import & clean SVG files strings
 * [url](https://github.com/rollup/rollup-plugin-url) – import any (binary) file as a `data:` URL or copies the asset to a destination folder
 * [vue-inline-svg](https://github.com/e-e-e/rollup-plugin-vue-inline-svg) - import SVG files as Vue components
 * [wasm](https://github.com/jamen/rollup-plugin-wasm) — use WebAssembly in Rollup bundles
