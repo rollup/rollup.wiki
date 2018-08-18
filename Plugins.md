@@ -120,6 +120,7 @@ Plugins for importing external files (non-JS, non-CSS) as modules.
 * [json](https://github.com/rollup/rollup-plugin-json) – convert JSON to ES6
 * [md](https://github.com/xiaofuzi/rollup-plugin-md) - import and compile markdown files
 * [memory](https://github.com/TrySound/rollup-plugin-memory) - load entry from memory
+* [rust](https://github.com/DrSensor/rollup-plugin-rust) - compile Rust code to be used in Javascript, either as WebAssembly or Node.js Addon
 * [shader](https://github.com/hujiulong/rollup-plugin-shader) - import GLSL shaders as strings
 * [spritesmith](https://github.com/linjinying/rollup-plugin-sprite) — converts set of images into a spritesheet and SASS/LESS/Stylus mixins based on spritesmith
 * [string](https://github.com/TrySound/rollup-plugin-string) – import text files as strings
