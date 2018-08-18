@@ -1,1 +1,1 @@
-gffhdger
+See [[pkg.module]], which supersedes `jsnext:main`.
