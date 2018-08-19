@@ -181,6 +181,7 @@ These plugins control the final output of the bundle, or how Rollup looks like w
 * [progress](https://github.com/jkuri/rollup-plugin-progress) - show current build progress
 * [rebase](https://github.com/sebastian-software/rollup-plugin-rebase) - copies and adjusts asset references to new relative location in destination folder
 * [serve](https://github.com/thgh/rollup-plugin-serve) – serve your bundle just like webpack-dev-server
+* [static-site](https://gitlab.com/thekelvinliu/rollup-plugin-static-site) - generate html out of thin air (or with any templating engine) for your static site bundle, kinda like html-webpack-plugin
 * [shift-header](https://github.com/jacksonrayhamilton/rollup-plugin-shift-header) - shift a "comment header" to the top of a bundle
 * [uglify](https://github.com/TrySound/rollup-plugin-uglify) - minify & uglify generated bundle
 
