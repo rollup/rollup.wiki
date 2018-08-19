@@ -14,6 +14,8 @@ Plugins allow you to customise Rollup's behaviour by, for example, transpiling c
 
 ## List of plugins
 
+_**Note:** Please do not edit this page to include new plugins. Instead, please submit a Pull Request to https://github.com/rollup/awesome._
+
 ### JS transpilation plugins
 
 These plugins affect your Javascript code, cleaning it, ensuring legacy compatibility, or converting from other language to Javascript.
