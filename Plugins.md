@@ -31,9 +31,12 @@ Your plugin package should export a function that returns an object with one or 
 * `resolveId` – a custom `( importee, importer ) => id` resolver (useful for e.g. locating third-party dependencies); you can also return a Promise. Returning `null` or `undefined` defers to other `resolveId` functions (and eventually the default resolution behavior); returning `false` signals that `importee` should be treated as an external module and not included in the bundle.
 * `load` – a custom `( id ) => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `transform` – a `( source, id ) => code | { code, map }` module transformer function; you can also return a Promise.
-* `transformChunk` (formerly `transformBundle`) – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function called for each Rollup output chunk file; you can also return a Promise. If you return `null`, no transformations will be applied.
-* `generateBundle` (formerly `onwrite` and `ongenerate`) - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
-
+* `renderChunk` – a `(code, { modules, exports, imports, fileName, isEntry }, outputOptions) => code | { code, map}` chunk transformer function called for each Rollup output chunk file; you can also return a Promise. If you return `null`, no transformations will be applied.
+* ~`transformBundle` – a `( source, { format } ) => code` or `( source, { format } ) => { code, map }` bundle transformer function.~ *This hook is deprecated and may be removed in a future Rollup version. Use `renderChunk` instead.*
+* ~`transformChunk` – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function.~ *This hook is deprecated and may be removed in a future Rollup version. Use `renderChunk` instead.*
+* `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
+* ~`ongenerate` - Function hook called when `bundle.generate()` is being executed.~ *This hook is deprecated and may be removed in a future Rollup version. Use `generateBundle` instead.*
+* ~`onwrite` - Function hook called when `bundle.write()` is being executed, after the file has been written to disk.~ *This hook is deprecated and may be removed in a future Rollup version. Use `generateBundle` instead.*
 
 * `intro` – an intro text or a function for generating intro text; you can also return a Promise.
 * `outro` – an intro text or a function for generating outro text; you can also return a Promise.
