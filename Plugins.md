@@ -32,6 +32,7 @@ Your plugin package should export a function that returns an object with one or 
 * `load` – a custom `( id ) => code | { code, map }` loader; you can also return a Promise. Returning `null` defers to other `load` functions (and eventually the default behavior of loading from the file system).
 * `transform` – a `( source, id ) => code | { code, map }` module transformer function; you can also return a Promise.
 * `renderChunk` – a `(code, { modules, exports, imports, fileName, isEntry }, outputOptions) => code | { code, map}` chunk transformer function called for each Rollup output chunk file; you can also return a Promise. If you return `null`, no transformations will be applied.
+* `watchChange` - a `(file) => { }` hook that notifies a plugin whenever rollup has detected a change to a monitored file in `--watch` mode.
 * ~`transformBundle` – a `( source, { format } ) => code` or `( source, { format } ) => { code, map }` bundle transformer function.~ *This hook is deprecated and may be removed in a future Rollup version. Use `renderChunk` instead.*
 * ~`transformChunk` – a `( source, outputOptions, chunk ) => code | { code, map}` chunk transformer function.~ *This hook is deprecated and may be removed in a future Rollup version. Use `renderChunk` instead.*
 * `generateBundle` - a `( outputOptions, bundle, isWrite ) => void` function hook called when `bundle.generate()` or `bundle.write()` is being executed; you can also return a Promise. `bundle` provides the full list of files being written or generated along with their details. 
