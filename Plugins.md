@@ -67,6 +67,7 @@ From within all hooks, you can access a number of utility functions via `this`:
 * `this.emitAsset( assetName, source )` - Emits a custom file to include in the output, returning its `assetId`. You can defer setting the source if you provide it later via `this.setAssetSource(assetId)`. A string or Buffer source must be set for each asset through either method or an error will be thrown on generate completion.
 * `this.setAssetSource( assetId, source )` - Set the deferred source of an asset.
 * `this.getAssetFileName( assetId )` - Get the file name of an asset, according to the `assetFileNames` output option pattern.
+* `this.meta` - A bucket containing potentially useful Rollup metadata. eg. `this.meta.rollupVersion`
 
 To reference an asset URL reference from within JS code, use the `import.meta.ROLLUP_ASSET_URL_[assetId]` replacement. For example:
 
