@@ -150,11 +150,11 @@ called when `bundle.generate()` is being executed.
 called when `bundle.write()` is being executed, after the file has been written
 to disk.
 
-* `transformBundle` – _**Use [`renderChunk`](#renderchunk)**_ - A `( source, { format } ) =>
-code` or `( source, { format } ) => { code, map }` bundle transformer function.
+* `transformBundle` – _**Use [`renderChunk`](#renderchunk)**_ - A `( source, chunk, { format } ) =>
+code` or `( source, chunk, { format } ) => { code, map }` bundle transformer function.
 
-* `transformChunk` – _**Use [`renderChunk`](#renderchunk)**_ - A `( source, outputOptions,
-chunk ) => code | { code, map}` chunk transformer function.
+* `transformChunk` – _**Use [`renderChunk`](#renderchunk)**_ - A `( source,
+chunk, outputOptions ) => code | { code, map}` chunk transformer function.
 
 More properties may be supported in future, as and when they prove necessary.
 
