@@ -15,8 +15,8 @@ import { rollup } from 'rollup';
 import nodeResolve from 'rollup-plugin-node-resolve';
 
 rollup({
-  entry: 'main.js',
-  plugins: [ nodeResolve({ jsnext: true, main: true }) ]
+  input: 'main.js',
+  plugins: [ nodeResolve({ preferBuiltins: false, browser: true }) ]
 }).then(...);
 ```
 
