@@ -1,1 +1,1 @@
-Moved to [rollupjs.org/#javascript-api](https://rollupjs.org/#javascript-api)
+Moved to [rollupjs.org](https://rollupjs.org/guide/en#javascript-api)
