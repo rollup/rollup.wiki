@@ -1,1 +1,1 @@
-Moved to [rollupjs.org/#introduction](https://rollupjs.org/guide/en#plugins)
+Moved to [rollupjs.org](https://rollupjs.org/guide/en#plugins)
