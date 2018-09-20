@@ -1,1 +1,1 @@
-## Tools
+Moved to [rollupjs.org](https://rollupjs.org/guide/en#tools)
