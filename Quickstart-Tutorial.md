@@ -1,1 +1,1 @@
-# test
+Moved to https://www.rollupjs.org/guide/en/#quick-start
